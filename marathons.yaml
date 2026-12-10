@@ -1,0 +1,36 @@
+# Marathons die de agent volgt.
+# Criterium: een leuke trip in een mooie stad, niet per se de grootste races.
+# Voeg gerust marathons toe of haal ze weg; de agent leest dit bestand bij elke run.
+# Velden: naam, stad, land, website (startpunt voor de zoektocht; mag leeg).
+
+marathons:
+  # Zuid-Europa
+  - {naam: "EDP Maratona de Lisboa", stad: Lissabon, land: Portugal, website: "https://www.maratonalisboa.com"}
+  - {naam: "EDP Maratona do Porto", stad: Porto, land: Portugal, website: "https://www.maratonadoporto.com"}
+  - {naam: "Zurich Maratón de Sevilla", stad: Sevilla, land: Spanje, website: "https://www.zurichmaratonsevilla.es"}
+  - {naam: "Maratón Valencia", stad: Valencia, land: Spanje, website: "https://www.valenciaciudaddelrunning.com"}
+  - {naam: "Zurich Marató Barcelona", stad: Barcelona, land: Spanje, website: "https://www.zurichmaratobarcelona.es"}
+  - {naam: "Maratón de Málaga", stad: Málaga, land: Spanje, website: ""}
+  - {naam: "Run Rome The Marathon", stad: Rome, land: Italië, website: "https://www.runromethemarathon.com"}
+  - {naam: "Firenze Marathon", stad: Florence, land: Italië, website: "https://www.firenzemarathon.it"}
+  - {naam: "Venicemarathon", stad: Venetië, land: Italië, website: "https://www.venicemarathon.it"}
+  - {naam: "Athens Marathon The Authentic", stad: Athene, land: Griekenland, website: "https://www.athensauthenticmarathon.gr"}
+
+  # Midden- en Oost-Europa
+  - {naam: "Vienna City Marathon", stad: Wenen, land: Oostenrijk, website: "https://www.vienna-marathon.com"}
+  - {naam: "Prague International Marathon", stad: Praag, land: Tsjechië, website: "https://www.runczech.com"}
+  - {naam: "Budapest Marathon", stad: Boedapest, land: Hongarije, website: "https://www.runinbudapest.com"}
+  - {naam: "Ljubljana Marathon", stad: Ljubljana, land: Slovenië, website: "https://www.ljubljanskimaraton.si"}
+  - {naam: "Cracovia Maraton", stad: Kraków, land: Polen, website: "https://www.cracoviamaraton.pl"}
+  - {naam: "BMW Berlin-Marathon", stad: Berlijn, land: Duitsland, website: "https://www.bmw-berlin-marathon.com"}
+
+  # West- en Noord-Europa
+  - {naam: "Schneider Electric Marathon de Paris", stad: Parijs, land: Frankrijk, website: "https://www.schneiderelectricparismarathon.com"}
+  - {naam: "Edinburgh Marathon", stad: Edinburgh, land: Schotland, website: "https://www.edinburghmarathon.com"}
+  - {naam: "Dublin Marathon", stad: Dublin, land: Ierland, website: "https://www.irishlifedublinmarathon.ie"}
+  - {naam: "Copenhagen Marathon", stad: Kopenhagen, land: Denemarken, website: "https://copenhagenmarathon.dk"}
+  - {naam: "Stockholm Marathon", stad: Stockholm, land: Zweden, website: "https://www.stockholmmarathon.se"}
+
+  # Verder weg
+  - {naam: "Kyoto Marathon", stad: Kyoto, land: Japan, website: "https://www.kyoto-marathon.com"}
+  - {naam: "Sanlam Cape Town Marathon", stad: Kaapstad, land: Zuid-Afrika, website: "https://www.capetownmarathon.com"}
