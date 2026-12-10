@@ -16,6 +16,8 @@ marathon die buitenlandse lopers toelaat.
 
 ## Stappen
 
+0. Haal eerst de laatste versie op met `git pull --rebase` (de eigenaar kan de
+   lijsten op GitHub hebben aangepast).
 1. Lees `marathons.yaml`, `data/ontdekt.yaml` en de vorige stand in
    `data/status.json` (kan leeg zijn).
 2. **Ontdekken** (op maandag, en bij de allereerste run als `data/ontdekt.yaml`
@@ -71,8 +73,9 @@ marathon die buitenlandse lopers toelaat.
    GitHub-tools die je hebt (bijv. `gh issue create` of een GitHub-MCP-tool).
    Lukt dat niet, schrijf de melding dan in de sectie "🔔 Nieuw" bovenaan de README
    (die doe je sowieso) en noem in je eindantwoord dat het issue niet lukte.
-   Heb je een e-mailconnector (zoals Gmail), stuur dan dezelfde tekst ook als
-   e-mail aan de eigenaar van het account.
+   Draai je op een Mac, toon dan ook een macOS-melding, bijvoorbeeld:
+   `osascript -e 'display notification "Lissabon: inschrijving open" with title "Marathon Watch"'`
+   (bij meerdere wijzigingen: aantal plus de belangrijkste in één regel).
 11. Eindig met een korte samenvatting: aantal gecontroleerd, belangrijke wijzigingen,
     en wat er niet lukte.
 
