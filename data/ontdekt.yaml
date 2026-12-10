@@ -1,4 +1,19 @@
 # Marathons die de agent zelf heeft gevonden. Zet negeren: true om er een te laten vallen,
 # of verplaats hem naar marathons.yaml om hem in het hoofdoverzicht te krijgen.
 
-marathons: []
+marathons:
+  - {naam: "Lifestar Malta Marathon", stad: "Mdina / Sliema", land: "Malta", website: "https://www.maltamarathon.com/", waarom: "Van de middeleeuwse vestingstad Mdina bergaf naar de Middellandse Zeekust, met daarna een lang weekend in Valletta in de winterzon.", ontdekt: "2026-12-10"}
+  - {naam: "Marathon du Médoc", stad: "Pauillac (bij Bordeaux)", land: "Frankrijk", website: "https://www.marathondumedoc.com/", waarom: "Verklede feestmarathon langs de wijnchâteaus van de Médoc met proeverijen onderweg, te combineren met Bordeaux.", ontdekt: "2026-12-10"}
+  - {naam: "Rimi Riga Marathon", stad: "Riga", land: "Letland", website: "https://rimirigamarathon.com/en/", waarom: "Art-nouveau en een UNESCO-binnenstad aan de Daugava, betaalbaar en goed bereikbaar voor een lang weekend.", ontdekt: "2026-12-10"}
+  - {naam: "Íslandsbanki Reykjavik Marathon", stad: "Reykjavik", land: "IJsland", website: "https://www.rmi.is/en", waarom: "Zomermarathon tijdens de cultuurnacht, ideaal te combineren met de Golden Circle en de IJslandse natuur.", ontdekt: "2026-12-10"}
+  - {naam: "Brooks Marathon du Lac d'Annecy", stad: "Annecy", land: "Frankrijk", website: "https://www.marathondulacannecy.fr/", waarom: "Rondje om het turquoise meer van Annecy met de Alpen als decor en een sfeervol oud centrum met grachten.", ontdekt: "2026-12-10"}
+  - {naam: "Zurich Rock 'n' Roll Running Series Madrid", stad: "Madrid", land: "Spanje", website: "https://rocknrollmadridrun.com/", waarom: "Hoofdstad met het Prado, het Retiro-park en tapas, op een lenteweekend met goed weer.", ontdekt: "2026-12-10"}
+  - {naam: "Marathon International de Marrakech", stad: "Marrakech", land: "Marokko", website: "https://www.marathon-marrakech.com/en", waarom: "Vlak parcours door de palmeraie met zicht op de Atlas, plus soeks en riads in de januarizon.", ontdekt: "2026-12-10"}
+  - {naam: "Swedbank Tallinn Marathon", stad: "Tallinn", land: "Estland", website: "https://www.jooks.ee/en/tallinn-marathon/", waarom: "Middeleeuwse UNESCO-oude stad met torens en stadsmuren aan de Oostzee.", ontdekt: "2026-12-10"}
+  - {naam: "ING Night Marathon Luxembourg", stad: "Luxemburg", land: "Luxemburg", website: "https://www.ing-night-marathon.lu/en/", waarom: "Feestelijke avondmarathon door de vestingstad en de Grund, op een paar uur rijden van Nederland.", ontdekt: "2026-12-10"}
+  - {naam: "Split Marathon", stad: "Split", land: "Kroatië", website: "https://www.splitmarathon.com/", waarom: "Start op de Riva bij het Paleis van Diocletianus, aan de Dalmatische kust buiten het hoogseizoen.", ontdekt: "2026-12-10"}
+  - {naam: "TUI Palma Marathon Mallorca", stad: "Palma de Mallorca", land: "Spanje", website: "https://tui-mml.com/palma-marathon/", waarom: "Start bij de kathedraal van Palma en loopt langs de baai, in de nazomer op Mallorca.", ontdekt: "2026-12-10"}
+  - {naam: "Baxters Loch Ness Marathon", stad: "Inverness", land: "Verenigd Koninkrijk", website: "https://caledoniangroupevents.co.uk/loch-ness-marathon", waarom: "Point-to-point door de Schotse Hooglanden langs Loch Ness met finish in Inverness.", ontdekt: "2026-12-10"}
+  - {naam: "Marathon du Mont-Saint-Michel", stad: "Cancale → Mont-Saint-Michel", land: "Frankrijk", website: "https://marathon-montsaintmichel.com/", waarom: "Langs de baai naar de iconische kloosterberg, met oesters in Cancale; de race keert terug na 8 jaar.", ontdekt: "2026-12-10"}
+  - {naam: "TCS Amsterdam Marathon", stad: "Amsterdam", land: "Nederland", website: "https://www.tcsamsterdammarathon.eu/", waarom: "Grachtenstad met finish in het Olympisch Stadion en een vlak parcours langs de Amstel.", ontdekt: "2026-12-10"}
+  - {naam: "Big Sur International Marathon", stad: "Big Sur / Carmel", land: "Verenigde Staten", website: "https://www.bigsurmarathon.org/", waarom: "Spectaculaire kustroute over Highway 1 langs de Californische kliffen en de Bixby Bridge.", ontdekt: "2026-12-10"}
