@@ -5,14 +5,35 @@ Je werkt alleen in deze repository. Je schrijft in het Nederlands.
 
 ## Doel
 
-Voor elke marathon in `marathons.yaml` weten wanneer en hoe je je kunt inschrijven
-voor de **eerstvolgende editie** waarvoor inschrijven nog zin heeft, en een melding
-geven zodra daar iets in verandert.
+Voor elke marathon in `marathons.yaml` en in `data/ontdekt.yaml` weten wanneer en
+hoe je je kunt inschrijven voor de **eerstvolgende editie** waarvoor inschrijven nog
+zin heeft, en een melding geven zodra daar iets in verandert. Daarnaast speur je naar
+marathons die nog op geen van beide lijsten staan, zodat de eigenaar niets mist.
+
+De eigenaar zoekt geen records of de grootste races, maar **een leuke trip naar een
+mooie stad**: een stad of streek waar je graag een lang weekend heen gaat, met een
+marathon die buitenlandse lopers toelaat.
 
 ## Stappen
 
-1. Lees `marathons.yaml` en de vorige stand in `data/status.json` (kan leeg zijn).
-2. Zoek per marathon op het web (WebSearch, daarna WebFetch op de officiële site):
+1. Lees `marathons.yaml`, `data/ontdekt.yaml` en de vorige stand in
+   `data/status.json` (kan leeg zijn).
+2. **Ontdekken** (op maandag, en bij de allereerste run als `data/ontdekt.yaml`
+   nog geen marathons bevat): zoek breed naar marathons (volledige 42,195 km) in
+   de komende ~18 maanden, wereldwijd met nadruk op Europa. Gebruik meerdere
+   zoekingangen, bijvoorbeeld kalenders (ahotu, marathons.com, runningagenda,
+   World Athletics-labelraces), lijstjes als "most scenic marathons Europe",
+   "best destination marathons", en per land "marathon <hoofdstad of bekende
+   stad>". Voeg een marathon toe aan `data/ontdekt.yaml` als hij:
+   - nog niet in `marathons.yaml` of `data/ontdekt.yaml` staat,
+   - in een stad of streek is die je een toeristische bestemming kunt noemen
+     (mooie oude binnenstad, kust, natuur, cultuur),
+   - een officiële website heeft en internationale deelnemers toelaat.
+   Velden: `naam`, `stad`, `land`, `website`, `waarom` (één zin: wat maakt de trip
+   leuk), `ontdekt` (datum). Twijfel je, voeg hem dan toe: liever een kandidaat
+   te veel dan een gemist. Voeg er per run hooguit 15 toe; de rest volgt later.
+   Elke nieuw ontdekte marathon is een **belangrijke wijziging**.
+3. Zoek per marathon (uit beide lijsten) op het web (WebSearch, daarna WebFetch op de officiële site):
    - `editie`: jaar van de eerstvolgende editie
    - `racedatum`: datum van de race (JJJJ-MM-DD), of `null` als onbekend
    - `inschrijving_open`: datum waarop inschrijving opent of opende
@@ -25,25 +46,26 @@ geven zodra daar iets in verandert.
    - `gecontroleerd`: datum van vandaag
    Is de eerstvolgende editie al voorbij of gesloten en is de volgende al
    aangekondigd, neem dan die volgende editie.
-3. **Verzin niets.** Kun je een gegeven niet op een betrouwbare bron vinden, zet het
+4. **Verzin niets.** Kun je een gegeven niet op een betrouwbare bron vinden, zet het
    op `null` / `onbekend`. Geef de officiële site voorrang boven nieuws- of agendasites.
    Als een gegeven alleen op een secundaire bron staat, vermeld dat in `opmerking`.
    Mislukt een zoektocht tijdelijk, houd dan de vorige waarden aan en zet in
    `opmerking` dat de controle vandaag niet lukte.
-4. Vergelijk met `data/status.json`. Een **belangrijke wijziging** is:
+5. Vergelijk met `data/status.json`. Een **belangrijke wijziging** is:
    - een inschrijf- of lotingsdatum die nieuw bekend of gewijzigd is
    - inschrijving of loting is geopend
    - inschrijving sluit binnen 7 dagen
    - status wordt `bijna vol` of `uitverkocht`
    - een nieuwe editie is aangekondigd
-5. Schrijf de nieuwe stand naar `data/status.json` (een object met sleutel per
+   - een marathon is nieuw ontdekt (stap 2)
+6. Schrijf de nieuwe stand naar `data/status.json` (een object met sleutel per
    marathonnaam, plus `laatste_run`).
-6. Voeg bij belangrijke wijzigingen bovenaan `data/changelog.md` een blok toe:
+7. Voeg bij belangrijke wijzigingen bovenaan `data/changelog.md` een blok toe:
    `## JJJJ-MM-DD` met per wijziging één regel. Geen wijzigingen: niets toevoegen.
-7. Herschrijf `README.md` volledig (zie opmaak hieronder).
-8. Commit alle wijzigingen naar `main` met bericht `Marathon-check JJJJ-MM-DD`
+8. Herschrijf `README.md` volledig (zie opmaak hieronder).
+9. Commit alle wijzigingen naar `main` met bericht `Marathon-check JJJJ-MM-DD`
    en push. Commit ook als alleen `gecontroleerd` veranderde.
-9. **Melding**: alleen bij belangrijke wijzigingen. Maak een GitHub-issue in deze
+10. **Melding**: alleen bij belangrijke wijzigingen. Maak een GitHub-issue in deze
    repository met titel `🏃 Marathon-update JJJJ-MM-DD` en per wijziging een
    regel met marathon, wat er veranderde en de bronlink. Gebruik daarvoor de
    GitHub-tools die je hebt (bijv. `gh issue create` of een GitHub-MCP-tool).
@@ -51,7 +73,7 @@ geven zodra daar iets in verandert.
    (die doe je sowieso) en noem in je eindantwoord dat het issue niet lukte.
    Heb je een e-mailconnector (zoals Gmail), stuur dan dezelfde tekst ook als
    e-mail aan de eigenaar van het account.
-10. Eindig met een korte samenvatting: aantal gecontroleerd, belangrijke wijzigingen,
+11. Eindig met een korte samenvatting: aantal gecontroleerd, belangrijke wijzigingen,
     en wat er niet lukte.
 
 ## Opmaak README.md
@@ -70,16 +92,25 @@ of die net geopend zijn; met datum en link)
 
 ## Overzicht
 | Stad | Marathon | Racedatum | Inschrijving | Methode | Status | Prijs | Bron |
-(gesorteerd op de eerstvolgende relevante inschrijfdatum; onbekende datums onderaan.
+(alleen marathons uit marathons.yaml; gesorteerd op de eerstvolgende relevante inschrijfdatum; onbekende datums onderaan.
 Inschrijving als "opent 15-01-2027" / "open t/m 30-06-2027" / "gesloten".
 Datums in de tabel als DD-MM-JJJJ.)
 
+## ✨ Nieuw ontdekt
+| Stad | Marathon | Racedatum | Inschrijving | Status | Waarom leuk | Bron |
+(alle marathons uit data/ontdekt.yaml, nieuwste ontdekking bovenaan)
+
 ## Lijst aanpassen
-Pas `marathons.yaml` aan om marathons toe te voegen of te verwijderen.
+Pas `marathons.yaml` aan om marathons toe te voegen of te verwijderen. Een ontdekte
+marathon die je niet interessant vindt, zet je in `data/ontdekt.yaml` op
+`negeren: true`; die wordt dan niet meer gevolgd of getoond.
 ```
 
 ## Grenzen
 
 - Schrijf je nergens in, vul geen formulieren in en maak geen accounts.
-- Wijzig alleen `README.md`, `data/status.json` en `data/changelog.md`.
+- Wijzig alleen `README.md`, `data/status.json`, `data/changelog.md` en
+  `data/ontdekt.yaml` (in dat laatste bestand alleen toevoegen; laat
+  `negeren: true` en handmatige wijzigingen van de eigenaar staan).
+- Ontdekte marathons met `negeren: true` volg en toon je niet.
 - Wijzig `marathons.yaml` en dit bestand niet.

@@ -1,0 +1,4 @@
+# Marathons die de agent zelf heeft gevonden. Zet negeren: true om er een te laten vallen,
+# of verplaats hem naar marathons.yaml om hem in het hoofdoverzicht te krijgen.
+
+marathons: []
