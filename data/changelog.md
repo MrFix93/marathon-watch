@@ -2,6 +2,12 @@
 
 Belangrijke wijzigingen in inschrijftermijnen, nieuwste bovenaan.
 
+## 2026-12-11
+
+- Prague International Marathon (Vodafone Prague Marathon) 2027: nu **uitverkocht**; alleen nog met registratiecode of later via charitypartners. [bron](https://www.runczech.com/en/events/vodafone-prague-marathon-2027)
+- TUI Palma Marathon Mallorca 2027 (ontdekt): inschrijving is **open** (vrije inschrijving, 7.000+ ingeschreven). [bron](https://palmademallorcamarathon.com/)
+- Ljubljana Marathon 2027: openingsdatum inschrijving nu bekend van officiële site: 19-10-2026 (was alleen secundair: 21-10). [bron](https://ljubljanskimaraton.si/en/marathon)
+
 ## 2026-12-10
 
 - Eerste run (nulmeting): 23 gevolgde marathons voor het eerst gecontroleerd; alle gevonden data zijn nieuw bekend (zie README).
