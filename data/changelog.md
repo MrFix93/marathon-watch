@@ -2,6 +2,11 @@
 
 Belangrijke wijzigingen in inschrijftermijnen, nieuwste bovenaan.
 
+## 2026-12-12
+
+- Split Marathon 2027 (ontdekt): inschrijving is **open** (vrije inschrijving); €68 t/m 31-12-2026, daarna €78/€88/€90. [bron](https://live.splitmarathon.com/event/STM27/register)
+- Zurich Rock 'n' Roll Madrid 2027 (ontdekt): sluitdatum inschrijving nu bekend: 11-04-2027 (of eerder bij uitverkoop); prijs €150. [bron](https://www.rockthesport.com/es/evento/zurich-rock-n-roll-running-series-madrid-2027)
+
 ## 2026-12-11
 
 - Prague International Marathon (Vodafone Prague Marathon) 2027: nu **uitverkocht**; alleen nog met registratiecode of later via charitypartners. [bron](https://www.runczech.com/en/events/vodafone-prague-marathon-2027)

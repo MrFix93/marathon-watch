@@ -1,8 +1,13 @@
 # 🏃 Marathon Watch
 
-Laatst bijgewerkt: 2026-12-11
+Laatst bijgewerkt: 2026-12-12
 
 ## 🔔 Nieuw
+
+**12-12-2026**
+
+- **Split 2027** (ontdekt): inschrijving is **open**; €68 t/m 31-12-2026, daarna €78. [bron](https://live.splitmarathon.com/event/STM27/register)
+- **Madrid 2027** (ontdekt): inschrijving sluit 11-04-2027 (of eerder bij uitverkoop); prijs €150. [bron](https://www.rockthesport.com/es/evento/zurich-rock-n-roll-running-series-madrid-2027)
 
 **11-12-2026**
 
@@ -24,9 +29,10 @@ Laatst bijgewerkt: 2026-12-11
 ## ⏰ Actie nodig
 
 - **Valencia** – loting: aanmelden 15-12-2026 11:00 t/m 21-12-2026 10:59 (Spaanse tijd). [info](https://www.valenciaciudaddelrunning.com/maraton/informacion-inscripciones/)
-- **Amsterdam** (ontdekt) – inschrijving opent 19-12-2026 12:00, €150, snel vol. [info](https://tcsamsterdammarathon.eu/registration)
+- **Amsterdam** (ontdekt) – inschrijving opent 19-12-2026 12:00 (ledenpresale 14–18 dec), €150, snel vol. [info](https://tcsamsterdammarathon.eu/registration)
 - **Parijs** – doorverkoopplatform voor startbewijzen opent 15-12-2026. [info](https://www.asicsmarathondeparis.com)
 - **Palma de Mallorca** (ontdekt) – net geopend; prijs en sluitdatum nog niet vermeld. [info](https://palmademallorcamarathon.com/)
+- **Split** (ontdekt) – net geopend; €68 t/m 31-12-2026, daarna €78. [info](https://live.splitmarathon.com/event/STM27/register)
 - **Porto** – net geopend (01-12-2026); vroegboekprijs €60 t/m 31-12-2026. [info](https://www.rockthesport.com/pt/evento/-edp-maratona-do-porto-2027/)
 - **Ljubljana** – €55 t/m 31-12-2026, daarna €65. [info](https://ljubljanskimaraton.si/en/marathon)
 
@@ -67,14 +73,14 @@ Laatst bijgewerkt: 2026-12-11
 | Riga (Letland) | [Rimi Riga Marathon](https://rimirigamarathon.com/en/) | 16-05-2027 | open t/m 15-05-2027 | open | Art-nouveau en een UNESCO-binnenstad aan de Daugava, betaalbaar en goed bereikbaar voor een lang weekend. | [link](https://rimirigamarathon.com/en/news/registration-for-the-rimi-riga-marathon-2027-is-open/) |
 | Reykjavik (IJsland) | [Íslandsbanki Reykjavik Marathon](https://www.rmi.is/en) | 21-08-2027 | open | open | Zomermarathon tijdens de cultuurnacht, ideaal te combineren met de Golden Circle en de IJslandse natuur. | [link](https://www.rmi.is/en/pricelist) |
 | Annecy (Frankrijk) | [Brooks Marathon du Lac d'Annecy](https://www.marathondulacannecy.fr/) | 25-04-2027 | uitverkocht | uitverkocht | Rondje om het turquoise meer van Annecy met de Alpen als decor en een sfeervol oud centrum met grachten. | [link](https://www.marathondulacannecy.fr/) |
-| Madrid (Spanje) | [Zurich Rock 'n' Roll Running Series Madrid](https://rocknrollmadridrun.com/) | 25-04-2027 | onbekend | onbekend | Hoofdstad met het Prado, het Retiro-park en tapas, op een lenteweekend met goed weer. | [link](https://rocknrollmadridrun.com/registration/?lang=en) |
+| Madrid (Spanje) | [Zurich Rock 'n' Roll Running Series Madrid](https://rocknrollmadridrun.com/) | 25-04-2027 | t/m 11-04-2027 (of tot uitverkocht) | onbekend | Hoofdstad met het Prado, het Retiro-park en tapas, op een lenteweekend met goed weer. | [link](https://www.rockthesport.com/es/evento/zurich-rock-n-roll-running-series-madrid-2027) |
 | Marrakech (Marokko) | [Marathon International de Marrakech](https://www.marathon-marrakech.com/en) | 31-01-2027 | open | open | Vlak parcours door de palmeraie met zicht op de Atlas, plus soeks en riads in de januarizon. | [link](https://www.marathon-marrakech.com/en/registration) |
 | Tallinn (Estland) | [Swedbank Tallinn Marathon](https://www.jooks.ee/en/tallinn-marathon/) | 12-09-2027 | open | open | Middeleeuwse UNESCO-oude stad met torens en stadsmuren aan de Oostzee. | [link](https://www.jooks.ee/en/tallinn-marathon/) |
-| Luxemburg (Luxemburg) | [ING Night Marathon Luxembourg](https://www.ing-night-marathon.lu/en/) | 08-05-2027 | onbekend | onbekend | Feestelijke avondmarathon door de vestingstad en de Grund, op een paar uur rijden van Nederland. | [link](https://www.ing-night-marathon.lu/en/information/faq.html) |
-| Split (Kroatië) | [Split Marathon](https://www.splitmarathon.com/) | 14-02-2027 | onbekend | onbekend | Start op de Riva bij het Paleis van Diocletianus, aan de Dalmatische kust buiten het hoogseizoen. | [link](https://www.splitmarathon.com/) |
+| Luxemburg (Luxemburg) | [ING Night Marathon Luxembourg](https://www.ing-night-marathon.lu/en/) | 08-05-2027 | t/m 24-03-2027 (tenzij eerder vol) | onbekend | Feestelijke avondmarathon door de vestingstad en de Grund, op een paar uur rijden van Nederland. | [link](https://www.ing-night-marathon.lu/en/disciplines/marathon.html) |
+| Split (Kroatië) | [Split Marathon](https://www.splitmarathon.com/) | 14-02-2027 | open | open | Start op de Riva bij het Paleis van Diocletianus, aan de Dalmatische kust buiten het hoogseizoen. | [link](https://live.splitmarathon.com/event/STM27/register) |
 | Palma de Mallorca (Spanje) | [TUI Palma Marathon Mallorca](https://tui-mml.com/palma-marathon/) | 17-10-2027 | open | open | Start bij de kathedraal van Palma en loopt langs de baai, in de nazomer op Mallorca. | [link](https://palmademallorcamarathon.com/) |
 | Inverness (Verenigd Koninkrijk) | [Baxters Loch Ness Marathon](https://caledoniangroupevents.co.uk/loch-ness-marathon) | 26-09-2027 | onbekend | onbekend | Point-to-point door de Schotse Hooglanden langs Loch Ness met finish in Inverness. | [link](https://caledoniangroupevents.co.uk/loch-ness-marathon) |
-| Cancale → Mont-Saint-Michel (Frankrijk) | [Marathon du Mont-Saint-Michel](https://marathon-montsaintmichel.com/) | onbekend | gesloten | gesloten | Langs de baai naar de iconische kloosterberg, met oesters in Cancale; de race keert terug na 8 jaar. | [link](https://stadion-actu.fr/le-marathon-du-mont-saint-michel-annonce-son-retour-en-2027/) |
+| Cancale → Mont-Saint-Michel (Frankrijk) | [Marathon du Mont-Saint-Michel](https://marathon-montsaintmichel.com/) | onbekend | gesloten | gesloten | Langs de baai naar de iconische kloosterberg, met oesters in Cancale; de race keert terug na 8 jaar. | [link](https://www.marathons.com/en/mont-saint-michel-marathon/marathon-du-mont-saint-michel-returns-in-2027-after-eight-year-absence_m4ly) |
 | Amsterdam (Nederland) | [TCS Amsterdam Marathon](https://www.tcsamsterdammarathon.eu/) | 31-10-2027 | opent 19-12-2026 | nog niet open | Grachtenstad met finish in het Olympisch Stadion en een vlak parcours langs de Amstel. | [link](https://tcsamsterdammarathon.eu/registration) |
 | Big Sur / Carmel (Verenigde Staten) | [Big Sur International Marathon](https://www.bigsurmarathon.org/) | 25-04-2027 | uitverkocht | uitverkocht | Spectaculaire kustroute over Highway 1 langs de Californische kliffen en de Bixby Bridge. | [link](https://www.bigsurmarathon.org/faqs/) |
 
