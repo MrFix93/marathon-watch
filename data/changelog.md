@@ -2,6 +2,16 @@
 
 Belangrijke wijzigingen in inschrijftermijnen, nieuwste bovenaan.
 
+## 2026-12-13
+
+- Run Rome The Marathon 2027: inschrijfdatums nu bekend via het officiële inschrijfplatform ENDU: open sinds 23-04-2026, sluit 17-02-2027 (of eerder bij vol). [bron](https://www.endu.net/it/events/run-rome-the-marathon)
+- Venicemarathon 2027: inschrijfdatums nu bekend via ENDU: open sinds 25-10-2026, sluit 18-10-2027 (of eerder bij 10.000 lopers). [bron](https://www.endu.net/it/events/venicemarathon-venice-marathon)
+- Firenze Marathon 2027: inschrijving blijkt **nog niet open** (ENDU: 'Iscrizioni chiuse', tarieven 'presto online'); de kerstactie van €69 hoorde bij 2026. [bron](https://www.endu.net/it/events/firenze-marathon-2027)
+- Athens Marathon The Authentic 2027: racedatum 14-11-2027 (countdown op de officiële site). [bron](https://www.athensauthenticmarathon.gr/)
+- Lifestar Malta Marathon 2027 (ontdekt): officiële sluitdatum 15-01-2027 (€60, daarna late inschrijving €70 niet gegarandeerd); open sinds 15-04-2026. [bron](https://maltamarathon.com/malta-marathon/malta-marathon-race-info/)
+- TUI Palma Marathon Mallorca 2027 (ontdekt): sluitdatum nu bekend: 03-10-2027 (of eerder bij vol); prijs €110. [bron](https://www.avaibooksports.com/inscripcion/tui-palma-marathon-mallorca-2027/inscripcion_datos/?lang=en)
+- Swedbank Tallinn Marathon 2027 (ontdekt): sluitdatum online inschrijving 12-09-2027; €65 t/m 31-12-2026, daarna €75. [bron](https://www.jooks.ee/en/tallinn-marathon/42-2-k)
+
 ## 2026-12-12
 
 - Split Marathon 2027 (ontdekt): inschrijving is **open** (vrije inschrijving); €68 t/m 31-12-2026, daarna €78/€88/€90. [bron](https://live.splitmarathon.com/event/STM27/register)
