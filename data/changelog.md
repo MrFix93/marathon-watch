@@ -2,6 +2,11 @@
 
 Belangrijke wijzigingen in inschrijftermijnen, nieuwste bovenaan.
 
+## 2026-12-14
+
+- Nieuw ontdekt (15): Nice-Cannes (07-11-2027, open), Bordeaux (datum 2027 nog onbekend), Rotterdam (11-04-2027, uitverkocht), Hamburg (25-04-2027, **bijna vol**), Luzern (31-10-2027, open), Oslo (18-09-2027), Salzburg (23-05-2027, open), Helsinki (08-05-2027, open), Lake Garda 42 (11-04-2027, uitverkocht), Verona (21-11-2027), Funchal/Madeira (31-01-2027, open t/m 31-12-2026), San Sebastián (2027 nog niet aangekondigd), Jeruzalem (19-03-2027, open), Vilnius (datum 2027 onbekend), Sydney (29-08-2027, loting gesloten).
+- Swedbank Tallinn Marathon 2027 (ontdekt): openingsdatum nu bekend: 11-10-2026 (start eerste prijsperiode). [bron](https://www.jooks.ee/en/tallinn-marathon/42-2-k)
+
 ## 2026-12-13
 
 - Run Rome The Marathon 2027: inschrijfdatums nu bekend via het officiële inschrijfplatform ENDU: open sinds 23-04-2026, sluit 17-02-2027 (of eerder bij vol). [bron](https://www.endu.net/it/events/run-rome-the-marathon)
