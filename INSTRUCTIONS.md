@@ -73,9 +73,13 @@ marathon die buitenlandse lopers toelaat.
    GitHub-tools die je hebt (bijv. `gh issue create` of een GitHub-MCP-tool).
    Lukt dat niet, schrijf de melding dan in de sectie "🔔 Nieuw" bovenaan de README
    (die doe je sowieso) en noem in je eindantwoord dat het issue niet lukte.
-   Draai je op een Mac, toon dan ook een macOS-melding, bijvoorbeeld:
-   `osascript -e 'display notification "Lissabon: inschrijving open" with title "Marathon Watch"'`
-   (bij meerdere wijzigingen: aantal plus de belangrijkste in één regel).
+   Draai je op een Mac, toon dan ook een klikbare macOS-melding met
+   `terminal-notifier` (in /opt/homebrew/bin). Laat een klik naar het zojuist
+   gemaakte issue gaan, of naar het overzicht als er geen issue is:
+   `terminal-notifier -title "Marathon Watch" -message "Lissabon: inschrijving open" -open "<issue-URL of https://github.com/MrFix93/marathon-watch#readme>" -group marathon-watch`
+   Bij meerdere wijzigingen: aantal plus de belangrijkste in één regel.
+   Mislukt terminal-notifier, val dan terug op
+   `osascript -e 'display notification "..." with title "Marathon Watch"'`.
 11. Eindig met een korte samenvatting: aantal gecontroleerd, belangrijke wijzigingen,
     en wat er niet lukte.
 
