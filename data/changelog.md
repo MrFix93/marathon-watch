@@ -2,6 +2,16 @@
 
 Belangrijke wijzigingen in inschrijftermijnen, nieuwste bovenaan.
 
+## 2026-12-15
+
+- Maratón Valencia 2027: loting-aanmelding loopt 15-12-2026 11:00 t/m 21-12-2026 10:59 en **sluit binnen 7 dagen** (officiële site noemt de data 'previstos'). [bron](https://www.valenciaciudaddelrunning.com/maraton/informacion-inscripciones/)
+- Budapest Marathon 2027: sluitdatum nu bekend: 30-09-2027 (laatste prijsschijf €130); huidige prijs €100 t/m 08-02-2027. [bron](https://marathon.runinbudapest.com/registration/)
+- Haspa Marathon Hamburg 2027 (ontdekt): nu **uitverkocht** (20.000 plekken vergeven). [bron](https://haspa-marathon-hamburg.de/en/news)
+- Swedbank Vilnius Marathon 2027 (ontdekt): racedatum 12-09-2027 bekend; inschrijving **open** (sinds 09-09-2026), €55 t/m 31-03-2027. [bron](https://www.manobegimas.lt/event/75)
+- Verona Run Marathon 2027 (ontdekt): inschrijving **open** via ENDU, sluit 16-11-2027; €64 t/m 31 januari. [bron](https://www.veronarunmarathon.it/iscrizioni-42km)
+- DNB Oslo Maraton 2027 (ontdekt): inschrijving **open** (aanmeldlink actief, geen openingsdatum vermeld); 1.350 NOK + 50 NOK licentie. [bron](https://oslomaraton.no/en/distanser/)
+- PUMA Salzburg Marathon 2027 (ontdekt): openingsdatum nu bekend: 25-08-2026 (datum nieuwsbericht 'Anmeldung geöffnet'). [bron](https://www.salzburg-marathon.at/)
+
 ## 2026-12-14
 
 - Nieuw ontdekt (15): Nice-Cannes (07-11-2027, open), Bordeaux (datum 2027 nog onbekend), Rotterdam (11-04-2027, uitverkocht), Hamburg (25-04-2027, **bijna vol**), Luzern (31-10-2027, open), Oslo (18-09-2027), Salzburg (23-05-2027, open), Helsinki (08-05-2027, open), Lake Garda 42 (11-04-2027, uitverkocht), Verona (21-11-2027), Funchal/Madeira (31-01-2027, open t/m 31-12-2026), San Sebastián (2027 nog niet aangekondigd), Jeruzalem (19-03-2027, open), Vilnius (datum 2027 onbekend), Sydney (29-08-2027, loting gesloten).
