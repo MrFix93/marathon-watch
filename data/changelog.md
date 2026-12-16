@@ -2,6 +2,11 @@
 
 Belangrijke wijzigingen in inschrijftermijnen, nieuwste bovenaan.
 
+## 2026-12-16
+
+- Maratón Valencia 2027: aanmelding voor de loting is **geopend** (loting loopt) en **sluit binnen 7 dagen**: 21-12-2026 10:59; trekking 12-01-2027. [bron](https://www.valenciaciudaddelrunning.com/maraton/informacion-inscripciones/)
+- Marathon de Paris 2027 (ASICS): officieel doorverkoopplatform (réattribution des dossards) is **geopend**; plekken komen vrij als ingeschrevenen afzeggen, prijs/sluitdatum niet vermeld. [bron](https://www.asicsmarathondeparis.com)
+
 ## 2026-12-15
 
 - Maratón Valencia 2027: loting-aanmelding loopt 15-12-2026 11:00 t/m 21-12-2026 10:59 en **sluit binnen 7 dagen** (officiële site noemt de data 'previstos'). [bron](https://www.valenciaciudaddelrunning.com/maraton/informacion-inscripciones/)
