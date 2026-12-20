@@ -2,6 +2,12 @@
 
 Belangrijke wijzigingen in inschrijftermijnen, nieuwste bovenaan.
 
+## 2026-12-20
+
+- TCS Amsterdam Marathon 2027 (ontdekt): inschrijving is **geopend** (19-12-2026); marathon 'Still available' à €150, halve marathon uitverkocht. [bron](https://www.tcsamsterdammarathon.nl/en)
+- Run Rome The Marathon 2027: officiële site meldt 'The waiting list is open'; status → **uitverkocht** (methode wachtlijst), afgeleid uit reglement, geen expliciete sold-out-tekst. [bron](https://www.runromethemarathon.com/en/)
+- Maratón Valencia 2027: aanmelding voor de loting **sluit binnen 7 dagen** (morgen, 21-12-2026 10:59). [bron](https://www.valenciaciudaddelrunning.com/maraton/informacion-inscripciones/)
+
 ## 2026-12-16
 
 - Maratón Valencia 2027: aanmelding voor de loting is **geopend** (loting loopt) en **sluit binnen 7 dagen**: 21-12-2026 10:59; trekking 12-01-2027. [bron](https://www.valenciaciudaddelrunning.com/maraton/informacion-inscripciones/)

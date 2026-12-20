@@ -1,8 +1,14 @@
 # 🏃 Marathon Watch
 
-Laatst bijgewerkt: 2026-12-16
+Laatst bijgewerkt: 2026-12-20
 
 ## 🔔 Nieuw
+
+**20-12-2026**
+
+- **Amsterdam 2027** (ontdekt): inschrijving is **geopend** (19-12-2026); marathon nog beschikbaar à €150, halve marathon al uitverkocht. [bron](https://www.tcsamsterdammarathon.nl/en)
+- **Rome 2027:** de officiële site meldt nu **'The waiting list is open'**; reguliere inschrijving vermoedelijk **vol** (geen expliciete sold-out-tekst). [bron](https://www.runromethemarathon.com/en/)
+- **Valencia 2027:** aanmelden voor de loting **sluit morgen, 21-12-2026 10:59** (Spaanse tijd). [bron](https://www.valenciaciudaddelrunning.com/maraton/informacion-inscripciones/)
 
 **16-12-2026**
 
@@ -39,35 +45,15 @@ Laatst bijgewerkt: 2026-12-16
 - **Palma de Mallorca 2027** (ontdekt): €110, sluit 03-10-2027 of eerder bij vol. [bron](https://www.avaibooksports.com/inscripcion/tui-palma-marathon-mallorca-2027/inscripcion_datos/?lang=en)
 - **Tallinn 2027** (ontdekt): €65 t/m 31-12-2026, daarna €75; online inschrijven tot de racedag (12-09-2027). [bron](https://www.jooks.ee/en/tallinn-marathon/42-2-k)
 
-**12-12-2026**
-
-- **Split 2027** (ontdekt): inschrijving is **open**; €68 t/m 31-12-2026, daarna €78. [bron](https://live.splitmarathon.com/event/STM27/register)
-- **Madrid 2027** (ontdekt): inschrijving sluit 11-04-2027 (of eerder bij uitverkoop); prijs €150. [bron](https://www.rockthesport.com/es/evento/zurich-rock-n-roll-running-series-madrid-2027)
-
-**11-12-2026**
-
-- **Praag 2027** (Vodafone Prague Marathon) is **uitverkocht**; alleen nog met registratiecode, later extra plaatsen via charitypartners. [bron](https://www.runczech.com/en/events/vodafone-prague-marathon-2027)
-- **Palma de Mallorca 2027** (ontdekt): inschrijving is **open** (al 7.000+ ingeschreven). [bron](https://palmademallorcamarathon.com/)
-- **Ljubljana 2027:** openingsdatum bevestigd op de officiële site (19-10-2026); €55 t/m 31-12-2026. [bron](https://ljubljanskimaraton.si/en/marathon)
-
-**10-12-2026 – eerste run (nulmeting):** alle 23 marathons voor het eerst gecontroleerd en 15 nieuwe marathons ontdekt. Hoogtepunten:
-
-- **Valencia 2027:** aanmelden voor de loting 15–21 december 2026 (gratis), trekking in januari.
-- **Amsterdam 2027 (nieuw ontdekt):** inschrijving opent za 19 december 2026 om 12:00, vorig jaar snel uitverkocht.
-- **Porto 2027:** inschrijving open sinds 1 december; €60 tot 31 december, daarna €80.
-- **Parijs 2027** (nu ASICS Marathon de Paris): doorverkoopplatform opent 15 december.
-- **Kraków 2027:** inschrijving opent 4 januari 2027.
-- Uitverkocht of loting voorbij: Sevilla, Barcelona, Wenen, Berlijn, Parijs, Dublin, Kopenhagen, Stockholm, Kyoto, Kaapstad.
-
 ## ⏰ Actie nodig
 
-- **Valencia** – loting loopt: aanmelden t/m **21-12-2026 10:59** (Spaanse tijd), gratis (€5 blokkade op creditcard); trekking 12-01-2027. [info](https://www.valenciaciudaddelrunning.com/maraton/informacion-inscripciones/)
-- **Amsterdam** (ontdekt) – inschrijving opent za **19-12-2026 12:00** (ledenpresale eerder), max. 32.000 lopers, vorig jaar snel vol. [info](https://www.tcsamsterdammarathon.nl/en/registration-2027-opened)
-- **Parijs** – officieel doorverkoopplatform is sinds 15/16-12 open; beschikbaarheid hangt af van vrijgegeven plekken. [info](https://in.reg.asicsmarathondeparis.com/marathon-2027/)
+- **Valencia** – loting loopt: aanmelden t/m **morgen 21-12-2026 10:59** (Spaanse tijd), gratis (€5 blokkade op creditcard); trekking 12-01-2027. [info](https://www.valenciaciudaddelrunning.com/maraton/informacion-inscripciones/)
+- **Amsterdam** (ontdekt) – inschrijving sinds 19-12-2026 **open**, €150, max. 32.000; vorig jaar in recordtijd uitverkocht. [info](https://www.tcsamsterdammarathon.nl/en)
+- **Rome** – wachtlijst geopend (reguliere inschrijving vermoedelijk vol). [info](https://www.runromethemarathon.com/en/)
+- **Parijs** – officieel doorverkoopplatform is open; beschikbaarheid hangt af van vrijgegeven plekken. [info](https://in.reg.asicsmarathondeparis.com/marathon-2027/)
 - **Funchal, Madeira** (ontdekt) – inschrijving à €90 loopt t/m 31-12-2026 (sluitdatum niet expliciet op officiële site). [info](https://madeiramarathon.com/)
 - **Prijsverhoging per 1-1-2027:** Porto (€60 → €80), Ljubljana (€55 → €65), Split (€68 → €78), Riga (€61 → €71), Tallinn (€65 → €75).
-- **Kraków** – inschrijving opent 04-01-2027 (net buiten 14 dagen). Florence opende vorig jaar op 7 januari; 2027-datum nog niet bekend.
-- Daarna: Helsinki-prijs stijgt per 13-01-2027 (€82 → €89); Malta sluit 15-01-2027.
+- Net daarna: **Kraków** opent 04-01-2027; Helsinki-prijs stijgt per 13-01-2027 (€82 → €89); Malta sluit 15-01-2027. Florence opende vorig jaar op 7 januari; 2027-datum nog niet bekend.
 
 ## Overzicht
 
@@ -75,7 +61,6 @@ Laatst bijgewerkt: 2026-12-16
 |---|---|---|---|---|---|---|---|
 | Valencia | Maratón Valencia | 05-12-2027 | open t/m 21-12-2026 | loting | loting loopt | €180 (via loting) | [link](https://www.valenciaciudaddelrunning.com/maraton/informacion-inscripciones/) |
 | Kraków | Cracovia Maraton | 18-04-2027 | opent 04-01-2027 | vrije inschrijving | nog niet open | – | [link](https://cracoviamaraton.pl/4-stycznia-ruszaja-zapisy-na-tauron-24-cracovia-maraton?category=368&hl=pl) |
-| Rome | Run Rome The Marathon | 14-03-2027 | open t/m 17-02-2027 | vrije inschrijving | open | – | [link](https://www.endu.net/it/events/run-rome-the-marathon) |
 | Ljubljana | Ljubljana Marathon | 17-10-2027 | open t/m 15-09-2027 | vrije inschrijving | open | €55 (t/m 31-12-2026), daarna oplopend tot €89 | [link](https://ljubljanskimaraton.si/en/marathon) |
 | Boedapest | Budapest Marathon | 10-10-2027 | t/m 30-09-2027 (of tot uitverkocht) | vrije inschrijving | onbekend | €100 t/m 08-02-2027 (terugkeerder €85, student €70), daarna €110/€115/€130 | [link](https://marathon.runinbudapest.com/registration/) |
 | Venetië | Venicemarathon | 24-10-2027 | open t/m 18-10-2027 | vrije inschrijving | open | €88 t/m 31-03-2027, daarna €99/€116/€132 | [link](https://venicemarathon.it/images/2027/atleti/Regolamento%20VM42K%20-%202027.pdf) |
@@ -88,6 +73,7 @@ Laatst bijgewerkt: 2026-12-16
 | Málaga | Maratón de Málaga | onbekend | nog niet open | vrije inschrijving | nog niet open | – | [link](https://www.generalimaratonmalaga.com/) |
 | Sevilla | Zurich Maratón de Sevilla | 21-02-2027 | uitverkocht | vrije inschrijving | uitverkocht | – | [link](https://www.zurichmaratonsevilla.es) |
 | Barcelona | Zurich Marató Barcelona | 14-03-2027 | uitverkocht | vrije inschrijving | uitverkocht | – | [link](https://www.zurichmaratobarcelona.es) |
+| Rome | Run Rome The Marathon | 14-03-2027 | uitverkocht (wachtlijst) | wachtlijst | uitverkocht | – | [link](https://www.runromethemarathon.com/en/) |
 | Wenen | Vienna City Marathon | 18-04-2027 | uitverkocht | wachtlijst | uitverkocht | – | [link](https://www.vienna-marathon.com) |
 | Praag | Prague International Marathon | 02-05-2027 | uitverkocht | charity/reisorganisatie | uitverkocht | – | [link](https://www.runczech.com/en/events/vodafone-prague-marathon-2027) |
 | Stockholm | Stockholm Marathon | 29-05-2027 | uitverkocht | vrije inschrijving | uitverkocht | – | [link](https://www.stockholmmarathon.se) |
@@ -129,7 +115,7 @@ Laatst bijgewerkt: 2026-12-16
 | Palma de Mallorca (Spanje) | [TUI Palma Marathon Mallorca](https://tui-mml.com/palma-marathon/) | 17-10-2027 | open t/m 03-10-2027 | open | Start bij de kathedraal van Palma en loopt langs de baai, in de nazomer op Mallorca. | [link](https://www.avaibooksports.com/inscripcion/tui-palma-marathon-mallorca-2027/inscripcion_datos/?lang=en) |
 | Inverness (Verenigd Koninkrijk) | [Baxters Loch Ness Marathon](https://caledoniangroupevents.co.uk/loch-ness-marathon) | 26-09-2027 | onbekend | onbekend | Point-to-point door de Schotse Hooglanden langs Loch Ness met finish in Inverness. | [link](https://caledoniangroupevents.co.uk/loch-ness-marathon) |
 | Cancale → Mont-Saint-Michel (Frankrijk) | [Marathon du Mont-Saint-Michel](https://marathon-montsaintmichel.com/) | 21-03-2027 | gesloten | gesloten | Langs de baai naar de iconische kloosterberg, met oesters in Cancale; de race keert terug na 8 jaar. | [link](https://www.festivalenfrance.com/festival/marathon-du-mont-saint-michel) |
-| Amsterdam (Nederland) | [TCS Amsterdam Marathon](https://www.tcsamsterdammarathon.eu/) | 31-10-2027 | opent 19-12-2026 | nog niet open | Grachtenstad met finish in het Olympisch Stadion en een vlak parcours langs de Amstel. | [link](https://www.tcsamsterdammarathon.nl/en/registration-2027-opened) |
+| Amsterdam (Nederland) | [TCS Amsterdam Marathon](https://www.tcsamsterdammarathon.eu/) | 31-10-2027 | open | open | Grachtenstad met finish in het Olympisch Stadion en een vlak parcours langs de Amstel. | [link](https://www.tcsamsterdammarathon.nl/en) |
 | Big Sur / Carmel (Verenigde Staten) | [Big Sur International Marathon](https://www.bigsurmarathon.org/) | 25-04-2027 | uitverkocht | uitverkocht | Spectaculaire kustroute over Highway 1 langs de Californische kliffen en de Bixby Bridge. | [link](https://www.bigsurmarathon.org/register/) |
 
 ## Lijst aanpassen
