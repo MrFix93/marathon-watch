@@ -1,10 +1,12 @@
 # 🏃 Marathon Watch
 
-Laatst bijgewerkt: 2026-12-22
+Laatst bijgewerkt: 2026-12-23
 
 ## 🔔 Nieuw
 
-_22-12-2026: geen belangrijke wijzigingen._
+**23-12-2026**
+
+- **Wachau** (ontdekt, 26-09-2027): inschrijving is **geopend** via het officiële platform time2win; sluit 31-08-2027. €110 voor de eerste 1.000 inschrijvers (nog 859 over), daarna €120/€130/€140 + €9,90 kosten. [bron](https://time2win.at/event/1261)
 
 **21-12-2026 – 15 nieuwe marathons ontdekt** (zie tabel onderaan):
 
@@ -26,25 +28,16 @@ _22-12-2026: geen belangrijke wijzigingen._
 - **Valencia 2027:** de loting is **geopend** en sluit al op **21-12-2026 10:59** (Spaanse tijd); trekking 12-01-2027. [bron](https://www.valenciaciudaddelrunning.com/maraton/informacion-inscripciones/)
 - **Parijs 2027:** het officiële doorverkoopplatform is **open**: plekken van afzeggers worden opnieuw toegewezen; prijs en sluitdatum niet vermeld. [bron](https://www.asicsmarathondeparis.com)
 
-**15-12-2026**
-
-- **Valencia 2027:** aanmelden voor de loting kan vanaf vandaag 11:00 en **sluit al op 21-12-2026 10:59**. [bron](https://www.valenciaciudaddelrunning.com/maraton/informacion-inscripciones/)
-- **Hamburg 2027** (ontdekt): nu **uitverkocht**. [bron](https://haspa-marathon-hamburg.de/en/news)
-- **Vilnius 2027** (ontdekt): race op 12-09-2027, inschrijving **open**, €55 t/m 31-03-2027. [bron](https://www.manobegimas.lt/event/75)
-- **Verona 2027** (ontdekt): inschrijving **open** t/m 16-11-2027, €64 t/m 31 januari. [bron](https://www.veronarunmarathon.it/iscrizioni-42km)
-- **Oslo 2027** (ontdekt): inschrijving **open**, 1.350 NOK + 50 NOK licentie. [bron](https://oslomaraton.no/en/distanser/)
-- **Budapest 2027:** sluitdatum bekend: 30-09-2027; nu €100 t/m 08-02-2027. [bron](https://marathon.runinbudapest.com/registration/)
-- **Salzburg 2027** (ontdekt): inschrijving bleek al open sinds 25-08-2026. [bron](https://www.salzburg-marathon.at/)
-
 ## ⏰ Actie nodig
 
-- **Funchal, Madeira** (ontdekt) – inschrijving à €90 loopt t/m **31-12-2026** (sluitdatum niet expliciet op officiële site). [info](https://madeiramarathon.com/)
+- **Funchal, Madeira** (ontdekt) – inschrijving à €90 loopt t/m **31-12-2026** (sluitdatum alleen via secundaire bron; officiële site noemt dit de laatste prijsstaffel). [info](https://madeiramarathon.com/)
 - **Prijsverhoging per 1-1-2027:** Porto (€60 → €80), Ljubljana (€55 → €65), Split (€68 → €78), Riga (€61 → €71), Tallinn (€65 → €75); Gdańsk (ontdekt) lager tarief t/m 31-12-2026.
 - **Kraków** – inschrijving opent **04-01-2027** (online, limiet 9.000). [info](https://cracoviamaraton.pl/4-stycznia-ruszaja-zapisy-na-tauron-24-cracovia-maraton?category=368&hl=pl)
+- **Wachau** (ontdekt) – net **geopend**; laagste tarief (€110) geldt voor de eerste 1.000 inschrijvers, nog 859 over. [info](https://time2win.at/event/1261)
 - **Amsterdam** (ontdekt) – inschrijving sinds 19-12-2026 **open**, €150, max. 32.000; halve marathon al uitverkocht. [info](https://www.tcsamsterdammarathon.nl/en)
 - **Rome** – alleen nog wachtlijst. [info](https://www.runromethemarathon.com/en/) · **Parijs** – officieel doorverkoopplatform open. [info](https://in.reg.asicsmarathondeparis.com/marathon-2027/)
 - **Valencia** – loting-aanmelding gesloten op 21-12-2026; trekking 12-01-2027.
-- **Rhodos** (ontdekt) – officieel inschrijfplatform toont de afstanden op 22-12 als 'niet beschikbaar' (mogelijk tijdelijk); status op onbekend gezet. [info](https://www.myrace.gr/event/5969/registrations.html)
+- **Rhodos** (ontdekt) – officieel inschrijfplatform spreekt zichzelf tegen (evenementpagina: marathon 'niet beschikbaar', racepagina: formulier actief); status onbekend. [info](https://www.myrace.gr/race/7874/registrations.html)
 - Net daarna: Helsinki-prijs stijgt na 12-01-2027 (€82 → €89); Malta sluit 15-01-2027; Edinburgh sluit volgens secundaire bronnen 31-01-2027; Florence opende vorig jaar op 7 januari (2027-datum nog niet bekend).
 
 ## Overzicht
@@ -56,7 +49,6 @@ _22-12-2026: geen belangrijke wijzigingen._
 | Boedapest | Budapest Marathon | 10-10-2027 | t/m 30-09-2027 (of tot uitverkocht) | vrije inschrijving | onbekend | €100 t/m 08-02-2027 (terugkeerder €85, student €70), daarna €110/€115/€130 | [link](https://marathon.runinbudapest.com/registration/) |
 | Venetië | Venicemarathon | 24-10-2027 | open t/m 18-10-2027 | vrije inschrijving | open | €88 t/m 31-03-2027, daarna €99/€116/€132 | [link](https://venicemarathon.it/images/2027/atleti/Regolamento%20VM42K%20-%202027.pdf) |
 | Porto | EDP Maratona do Porto | 07-11-2027 | open t/m 29-10-2027 | vrije inschrijving | open | €60 t/m 31-12-2026, daarna €80/€90/€100 | [link](https://www.rockthesport.com/pt/evento/-edp-maratona-do-porto-2027/) |
-| Florence | Firenze Marathon | 28-11-2027 | nog niet open | vrije inschrijving | nog niet open | – | [link](https://www.endu.net/it/events/firenze-marathon-2027) |
 | Sevilla | Zurich Maratón de Sevilla | 21-02-2027 | uitverkocht | vrije inschrijving | uitverkocht | – | [link](https://www.zurichmaratonsevilla.es) |
 | Kyoto | Kyoto Marathon | 21-02-2027 | gesloten | loting | gesloten | JPY 35.000 (buitenland) | [link](https://www.kyoto-marathon.com/runner/) |
 | Barcelona | Zurich Marató Barcelona | 14-03-2027 | uitverkocht | vrije inschrijving | uitverkocht | – | [link](https://www.zurichmaratobarcelona.es) |
@@ -72,6 +64,7 @@ _22-12-2026: geen belangrijke wijzigingen._
 | Lissabon | EDP Maratona de Lisboa | 09-10-2027 | nog niet open | onbekend | nog niet open | – | [link](https://www.running-portugal.com/lisbon/marathon/en/register01.html) |
 | Dublin | Dublin Marathon | 24-10-2027 | gesloten | loting | gesloten | €130 | [link](https://www.irishlifedublinmarathon.ie) |
 | Athene | Athens Marathon The Authentic | 14-11-2027 | nog niet open | vrije inschrijving | nog niet open | – | [link](https://www.athensauthenticmarathon.gr/) |
+| Florence | Firenze Marathon | 28-11-2027 | nog niet open | vrije inschrijving | nog niet open | – | [link](https://www.endu.net/it/events/firenze-marathon-2027) |
 | Valencia | Maratón Valencia | 05-12-2027 | gesloten | loting | gesloten | €180 (via loting) | [link](https://www.valenciaciudaddelrunning.com/maraton/informacion-inscripciones/) |
 | Málaga | Maratón de Málaga | onbekend | nog niet open | vrije inschrijving | nog niet open | – | [link](https://www.generalimaratonmalaga.com/) |
 
@@ -91,7 +84,7 @@ _22-12-2026: geen belangrijke wijzigingen._
 | Gdańsk (Polen) | [Energa Gdańsk Maraton](https://www.gdanskmaraton.com/en/) | 25-04-2027 | open | open | Door de gerestaureerde Hanzestad met de Lange Markt en de Motława-kade, aan de Oostzeekust. | [link](https://www.gdanskmaraton.com/en/) |
 | Lyon (Frankrijk) | [Run In Lyon Marathon](https://www.runinlyon.com/en) | 03-10-2027 | open | open | Door het Renaissance-centrum Vieux Lyon (UNESCO) en langs Rhône en Saône, in de gastronomische hoofdstad van Frankrijk. | [link](https://www.runinlyon.com/en/races/run-in-lyon-engaged) |
 | Ravenna (Italië) | [Maratona di Ravenna Città d'Arte](https://maratonadiravenna.com/) | 14-11-2027 | open | open | Langs de byzantijnse mozaïeken en monumenten van Ravenna (acht UNESCO-sites), dicht bij de Adriatische kust. | [link](https://maratonadiravenna.com/) |
-| Emmersdorf - Krems (Wachau) (Oostenrijk) | [WACHAUmarathon](https://wachaumarathon.com/en) | 26-09-2027 | onbekend | onbekend | Een vlakke route langs de Donau door de Wachau (UNESCO), met wijngaarden, abdijen en het oude stadje Krems als finish. | [link](https://wachaumarathon.com/en) |
+| Emmersdorf - Krems (Wachau) (Oostenrijk) | [WACHAUmarathon](https://wachaumarathon.com/en) | 26-09-2027 | open t/m 31-08-2027 | open | Een vlakke route langs de Donau door de Wachau (UNESCO), met wijngaarden, abdijen en het oude stadje Krems als finish. | [link](https://time2win.at/event/1261) |
 | La Rochelle (Frankrijk) | [Marathon de La Rochelle Serge Vigot](https://marathondelarochelle.com/) | onbekend | nog niet open | nog niet open | Langs de Atlantische kust en de oude haven met de middeleeuwse torens van La Rochelle, met een feestelijke sfeer op straat. | [link](https://marathondelarochelle.com/) |
 | Honolulu (Oahu, Hawaï) (Verenigde Staten) | [JAL Honolulu Marathon](https://www.honolulumarathon.org) | 12-12-2027 | open | open | Een tropische decembermarathon langs Waikiki Beach en de vulkaankrater Diamond Head, zonder loting of limiet. | [link](https://www.honolulumarathon.org/key-information/faqs) |
 | Nice → Cannes (Frankrijk) | [Marathon des Alpes-Maritimes Nice-Cannes](https://www.marathon06.com/) | 07-11-2027 | open | open | Van de Promenade des Anglais in Nice langs de Côte d'Azur naar de Croisette in Cannes, in de novemberzon. | [link](https://www.marathon06.com/2027/AN/epreuves/marathon/) |

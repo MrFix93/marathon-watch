@@ -2,6 +2,10 @@
 
 Belangrijke wijzigingen in inschrijftermijnen, nieuwste bovenaan.
 
+## 2026-12-23
+
+- WACHAUmarathon 2027 (ontdekt): inschrijving is **geopend** (officieel platform time2win), race 26-09-2027; sluit 31-08-2027; €110 voor de eerste 1.000 inschrijvers (nog 859 over), daarna €120/€130/€140 + €9,90 kosten. [bron](https://time2win.at/event/1261)
+
 ## 2026-12-21
 
 - Nieuw ontdekt (15): Tromsø Midnight Sun (19-06-2027, open), Jungfrau-Marathon Interlaken (11-09-2027, opent 14-02-2027), Bologna (07-03-2027, open t/m 21-02-2027), Zürich (11-04-2027, uitverkocht), York (17-10-2027, open), Antwerpen (24-10-2027, open), Rhodos (18-04-2027, open), Limassol (04-04-2027, open; datum onzeker), Bergen (24-04-2027, open), Gdańsk (25-04-2027, open), Lyon (03-10-2027, open), Ravenna (14-11-2027, open), Wachau (26-09-2027, onbekend), La Rochelle (datum 2027 onbekend), Honolulu (12-12-2027, open).
