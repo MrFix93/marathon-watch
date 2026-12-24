@@ -2,6 +2,10 @@
 
 Belangrijke wijzigingen in inschrijftermijnen, nieuwste bovenaan.
 
+## 2026-12-24
+
+- Maratona do Funchal 2027 (ontdekt): inschrijving **sluit binnen 7 dagen** (31-12-2026; laatste prijsstaffel €90, sluitdatum alleen via secundaire bron worldsmarathons.com); race 31-01-2027. [bron](https://madeiramarathon.com/)
+
 ## 2026-12-23
 
 - WACHAUmarathon 2027 (ontdekt): inschrijving is **geopend** (officieel platform time2win), race 26-09-2027; sluit 31-08-2027; €110 voor de eerste 1.000 inschrijvers (nog 859 over), daarna €120/€130/€140 + €9,90 kosten. [bron](https://time2win.at/event/1261)
