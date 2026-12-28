@@ -2,6 +2,10 @@
 
 Belangrijke wijzigingen in inschrijftermijnen, nieuwste bovenaan.
 
+## 2026-12-28
+
+- Nieuw ontdekt (12): Milaan (04-04-2027, open t/m 31-03-2027), Zagreb (10-10-2027, open, €45), Belgrado (18-04-2027, nog niet open), Sofia (10-10-2027, status onbekend), Vancouver (02-05-2027, vol; **loting** voor 200 extra plekken t/m 10-01-2027), Dingle (04-09-2027, alleen wachtlijst), Elzas/Molsheim (30-05-2027, alleen wachtlijst), Lago Maggiore (07-11-2027, inschrijfknop actief, status onbekend), Brighton (04-04-2027, alleen nog charity), Košice (03-10-2027, €55 t/m 31-03-2027, status onbekend), Buenos Aires (19-09-2027, US$120 buitenlanders), Lausanne (24-10-2027, open, CHF 89 t/m 28-02-2027).
+
 ## 2026-12-24
 
 - Maratona do Funchal 2027 (ontdekt): inschrijving **sluit binnen 7 dagen** (31-12-2026; laatste prijsstaffel €90, sluitdatum alleen via secundaire bron worldsmarathons.com); race 31-01-2027. [bron](https://madeiramarathon.com/)
