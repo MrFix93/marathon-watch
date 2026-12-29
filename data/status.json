@@ -8,8 +8,8 @@
     "status": "nog niet open",
     "prijs": null,
     "bron": "https://www.running-portugal.com/lisbon/marathon/en/register01.html",
-    "opmerking": "Officieel 28-12: registratiepagina nog steeds 'Registrations are not open yet', alleen (gratis) prioriteitslijst zonder garantie; race za 09-10-2027 (halve/8K zo 10-10); openingsdatum, prijs en loting niet vermeld. Volgens secundaire bronnen geen loting; 2026 kostte €70/€95/€130 per schijf.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: registratiepagina nog steeds 'Registrations are not open yet', alleen prioriteitslijst zonder garantie; race za 09-10-2027. Openingsdatum, prijs en loting niet vermeld. Volgens secundaire bronnen geen loting; 2026 kostte €70/€95/€130 per schijf.",
+    "gecontroleerd": "2026-12-29"
   },
   "EDP Maratona do Porto": {
     "editie": 2027,
@@ -20,8 +20,8 @@
     "status": "open",
     "prijs": "€60 t/m 31-12-2026, daarna €80/€90/€100",
     "bron": "https://www.rockthesport.com/pt/evento/-edp-maratona-do-porto-2027/",
-    "opmerking": "Officieel (Rockthesport) 28-12: ongewijzigd; racedag 07-11-2027 08:00; inschrijving 01-12-2026 t/m 29-10-2027; €60 t/m 31-12-2026, daarna €80 (t/m 31-03), €90 (t/m 31-08), €100 (t/m 29-10); excl. administratiekosten. LET OP: €60-tarief geldt nog t/m 31-12 (3 dagen). Geen uitverkocht-melding.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel (Rockthesport) 29-12: ongewijzigd; racedag 07-11-2027 08:00; inschrijving 01-12-2026 t/m 29-10-2027; €60 t/m 31-12-2026, daarna €80 (t/m 31-03), €90 (t/m 31-08), €100 (t/m 29-10); excl. administratiekosten. LET OP: €60-tarief geldt nog maar t/m 31-12 (2 dagen). Geen uitverkocht-melding (wel een kennelijk achtergebleven pop-up 'evento finalizado').",
+    "gecontroleerd": "2026-12-29"
   },
   "Zurich Maratón de Sevilla": {
     "editie": 2027,
@@ -32,8 +32,8 @@
     "status": "uitverkocht",
     "prijs": null,
     "bron": "https://www.zurichmaratonsevilla.es",
-    "opmerking": "Officieel 28-12: ongewijzigd; race 21-02-2027, 'Dorsales agotados' (record 20.000, uitverkocht sinds 24-04-2026), alleen nog wachtlijst. Inschrijving opende 07-04-2026. Prijs niet op officiële site; secundair €82,10 (niet-inwoners).",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; race 21-02-2027, 'Dorsales agotados' (record 20.000), alleen nog wachtlijst. Inschrijving opende 07-04-2026. Prijs niet op officiële site; secundair €82,10 (niet-inwoners).",
+    "gecontroleerd": "2026-12-29"
   },
   "Maratón Valencia": {
     "editie": 2027,
@@ -44,8 +44,8 @@
     "status": "gesloten",
     "prijs": "€180 (via loting)",
     "bron": "https://www.valenciaciudaddelrunning.com/maraton/informacion-inscripciones/",
-    "opmerking": "Officieel 28-12: ongewijzigd. Race 05-12-2027. Loting-aanmelding 15-12 (11:00) t/m 21-12-2026 (10:59) gesloten; trekking 12-01-2027, uitslag 13-01, betalen winnaars 13–20-01; wachtlijst februari (€200). Loting €180. 37.000 plaatsen (FAQ noemt 36.000).",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd. Race 05-12-2027. Loting-aanmelding 15-12 t/m 21-12-2026 (10:59) gesloten; trekking 12-01-2027, uitslag 13-01, betalen winnaars 13–20-01; daarna wachtlijst (februari, €200). Loting €180. 37.000 plaatsen (FAQ noemt 36.000).",
+    "gecontroleerd": "2026-12-29"
   },
   "Zurich Marató Barcelona": {
     "editie": 2027,
@@ -56,8 +56,8 @@
     "status": "uitverkocht",
     "prijs": null,
     "bron": "https://www.zurichmaratobarcelona.es",
-    "opmerking": "Officieel 28-12: ongewijzigd; race 14-03-2027, inschrijving geopend 30-04-2026, nieuwsbericht 01-11-2026 meldt sluiting (37.000 startnummers verkocht); wachtlijstpagina ('Llista d'espera') gelinkt; geen prijzen op officiële site. Secundair (eerder): €80–100.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; race 14-03-2027, inschrijving gesloten (37.000 startnummers verkocht, sluiting gemeld 01-11-2026); wachtlijst ('Llista d'espera') gelinkt; geen prijzen op officiële site. Secundair (eerder): €80–100.",
+    "gecontroleerd": "2026-12-29"
   },
   "Maratón de Málaga": {
     "editie": 2027,
@@ -68,8 +68,8 @@
     "status": "nog niet open",
     "prijs": null,
     "bron": "https://www.generalimaratonmalaga.com/",
-    "opmerking": "Officiële site 28-12: nog steeds 'Inscripciones 2027 próximamente', geen datum of prijs. Editie 2026 was 08-11-2026; datum 2027 nog onbekend (secundair, marathons.com: begin november 2027).",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officiële site 29-12: nog steeds 'Inscripciones 2027 próximamente', geen datum of prijs. Editie 2026 was 08-11-2026; datum 2027 onbekend (secundair, marathons.com: begin november 2027).",
+    "gecontroleerd": "2026-12-29"
   },
   "Run Rome The Marathon": {
     "editie": 2027,
@@ -80,8 +80,8 @@
     "status": "uitverkocht",
     "prijs": null,
     "bron": "https://www.runromethemarathon.com/en/",
-    "opmerking": "Officieel 28-12: ongewijzigd; homepage toont 'The waiting List is open' (rrtm.endu.net), racedag 14-03-2027. Geen expliciete 'sold out'-tekst; sluitdatum 17-02-2027 uit eerdere ENDU-gegevens (niet op homepage, vandaag niet geverifieerd). Prijs niet vermeld.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; homepage toont 'The waiting List is open' (rrtm.endu.net), racedag 14-03-2027. Geen expliciete 'sold out'-tekst; sluitdatum 17-02-2027 uit eerdere ENDU-gegevens (niet op homepage, niet opnieuw geverifieerd). Prijs niet vermeld.",
+    "gecontroleerd": "2026-12-29"
   },
   "Firenze Marathon": {
     "editie": 2027,
@@ -92,8 +92,8 @@
     "status": "nog niet open",
     "prijs": null,
     "bron": "https://www.endu.net/it/events/firenze-marathon-2027",
-    "opmerking": "Officieel 28-12: ongewijzigd; site toont 28-11-2027 en knop 'ISCRIVITI ADESSO' naar ENDU; ENDU toont alleen code voor gereserveerde plaatsen, geen tarieven/openings- of sluitdatum. Sluitdatum 15-11-2027 uit eerdere controle, niet opnieuw bevestigd. Opent volgens secundaire bronnen meestal in januari.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; site en ENDU tonen 28-11-2027, ENDU alleen code voor gereserveerde plaatsen, geen tarieven/openingsdatum. Sluitdatum 15-11-2027 uit eerdere controle, niet opnieuw bevestigd. Opent volgens secundaire bron (marathons.com) meestal in januari.",
+    "gecontroleerd": "2026-12-29"
   },
   "Venicemarathon": {
     "editie": 2027,
@@ -104,8 +104,8 @@
     "status": "open",
     "prijs": "€88 t/m 31-03-2027, daarna €99/€116/€132",
     "bron": "https://venicemarathon.it/images/2027/atleti/Regolamento%20VM42K%20-%202027.pdf",
-    "opmerking": "Officieel 28-12: homepage countdown 24-10-2027 en 'REGISTER NOW' (ENDU), geen uitverkocht-melding; geen prijzen op homepage. Prijzen uit reglement 2027 (€88 t/m 31-03-2027); open/sluitdatum uit ENDU-gegevens (eerdere controle). Max. 10.000 deelnemers; sluit eerder bij vol.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: homepage countdown 24-10-2027 en 'REGISTER NOW', geen uitverkocht-melding. Prijzen uit reglement 2027 (€88 t/m 31-03-2027); open/sluitdatum uit ENDU-gegevens (eerdere controle). Max. 10.000 deelnemers; sluit eerder bij vol.",
+    "gecontroleerd": "2026-12-29"
   },
   "Athens Marathon The Authentic": {
     "editie": 2027,
@@ -116,8 +116,8 @@
     "status": "nog niet open",
     "prijs": null,
     "bron": "https://www.athensauthenticmarathon.gr/",
-    "opmerking": "Officiële homepage 28-12: ongewijzigd, alleen countdown naar 44e marathon; geen datum/registratie-info (registratielinks nog voor 43e editie 08-11-2026). Racedatum 14-11-2027 afgeleid van countdown/touroperators (enkele bureaus: 07-11-2027). Secundair (grandpl.com): inschrijving verwacht eind april 2027 (2026: 24-04, uitverkocht <36 uur).",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officiële homepage 29-12: ongewijzigd, alleen countdown naar 44e marathon zonder datum; registratielinks nog voor 43e editie (08-11-2026). Racedatum 14-11-2027 afgeleid van countdown/touroperators (enkele bureaus: 07-11-2027). Secundair (grandpl.com): inschrijving verwacht eind april 2027 (2026: 24-04, uitverkocht <36 uur).",
+    "gecontroleerd": "2026-12-29"
   },
   "Vienna City Marathon": {
     "editie": 2027,
@@ -128,8 +128,8 @@
     "status": "uitverkocht",
     "prijs": null,
     "bron": "https://www.vienna-marathon.com",
-    "opmerking": "Officieel 28-12: race 18-04-2027, marathon (ook halve en estafette) alleen via wachtlijst ('Zur Warteliste'); geen prijs op site. Volgens ORF (secundair) al in september 2026 vol. Prijs volgens secundaire bronnen ca. €155.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: race 18-04-2027, marathon alleen via wachtlijst ('Zur Warteliste'); geen prijs op site. Volgens ORF (secundair) al in september 2026 vol; prijs volgens secundaire bronnen ca. €155.",
+    "gecontroleerd": "2026-12-29"
   },
   "Prague International Marathon": {
     "editie": 2027,
@@ -140,8 +140,8 @@
     "status": "uitverkocht",
     "prijs": null,
     "bron": "https://www.runczech.com/en/events/vodafone-prague-marathon-2027",
-    "opmerking": "Officieel 28-12: ongewijzigd, 'The Vodafone Prague Marathon 2027 is sold out'; extra plaatsen later via charitypartners (o.a. Svetluška), datum nog niet bekend. Racedag zo 02-05-2027 08:00.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd, marathon 2027 uitverkocht; extra plaatsen later via charitypartners (o.a. Svetluška), datum nog niet bekend. Racedag zo 02-05-2027 08:00.",
+    "gecontroleerd": "2026-12-29"
   },
   "Budapest Marathon": {
     "editie": 2027,
@@ -152,8 +152,8 @@
     "status": "onbekend",
     "prijs": "€100 t/m 08-02-2027 (terugkeerder €85, student €70), daarna €110/€115/€130",
     "bron": "https://marathon.runinbudapest.com/registration/",
-    "opmerking": "Officieel 28-12: prijstabel 2027 ongewijzigd (€100 t/m 08-02-2027; daarna €110 t/m 07-06, €115 t/m 30-08, €130 t/m 30-09-2027) met link naar inschrijfformulier; site zegt niet expliciet dat inschrijving open is. Racedatum 10-10-2027 uit eerdere homepage-check. Methode alleen volgens secundaire bronnen.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: prijstabel 2027 ongewijzigd (€100 t/m 08-02-2027; daarna €110 t/m 07-06, €115 t/m 30-08, €130 t/m 30-09-2027) met link naar inschrijfformulier; geen uitverkocht-melding, maar site zegt niet expliciet dat inschrijving open is. Racedatum 10-10-2027 uit eerdere homepage-check.",
+    "gecontroleerd": "2026-12-29"
   },
   "Ljubljana Marathon": {
     "editie": 2027,
@@ -164,8 +164,8 @@
     "status": "open",
     "prijs": "€55 t/m 31-12-2026, daarna €65/€69/€75/€85/€89",
     "bron": "https://ljubljanskimaraton.si/en/marathon",
-    "opmerking": "Officieel 28-12: ongewijzigd; race 17-10-2027 09:00, online inschrijven t/m 15-09-2027. Staffel €55 t/m 31-12-2026, €65 (01-01 t/m 31-03-2027), €69, €75, €85, €89. LET OP: prijsstijging naar €65 per 1 januari 2027 (over 4 dagen). Geen uitverkocht-melding.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; race 17-10-2027 09:00, online inschrijven t/m 15-09-2027. €55 t/m 31-12-2026, daarna €65 (01-01 t/m 31-03-2027), €69, €75, €85, €89. LET OP: prijsstijging naar €65 per 1 januari 2027 (over 3 dagen). Geen uitverkocht-melding.",
+    "gecontroleerd": "2026-12-29"
   },
   "Cracovia Maraton": {
     "editie": 2027,
@@ -176,8 +176,8 @@
     "status": "nog niet open",
     "prijs": null,
     "bron": "https://cracoviamaraton.pl/4-stycznia-ruszaja-zapisy-na-tauron-24-cracovia-maraton?category=368&hl=pl",
-    "opmerking": "Officieel 28-12: ongewijzigd; zapisy openen 04-01-2027 (online), limiet 9000; race 18-04-2027. Prijzen nog niet gepubliceerd. (www-subdomein geeft certificaatfout, cracoviamaraton.pl werkt.)",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; online inschrijving opent 04-01-2027, limiet 9000; race 18-04-2027. Prijzen en reglement 2027 nog niet gepubliceerd. (www-subdomein geeft certificaatfout, cracoviamaraton.pl werkt.)",
+    "gecontroleerd": "2026-12-29"
   },
   "BMW Berlin-Marathon": {
     "editie": 2027,
@@ -188,8 +188,8 @@
     "status": "gesloten",
     "prijs": "€215",
     "bron": "https://www.generali-berlin-marathon.com/en/registration/run",
-    "opmerking": "Officieel 28-12: ongewijzigd. Heet vanaf 2027 GENERALI BERLIN-MARATHON. Loting (01-10 t/m 12-11-2026) gesloten, uitslag 03-12-2026; €215 alleen bij toewijzing. Nog via charity (of Jubilee Club). Geen 'second chance' vermeld. Racedatum alleen op secundaire bron (visitberlin.de).",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd. Heet vanaf 2027 GENERALI BERLIN-MARATHON. Loting (01-10 t/m 12-11-2026) gesloten, uitslag 03-12-2026; €215 alleen bij toewijzing. Nog via charity, reisorganisatie of Jubilee Club. Racedatum alleen op secundaire bron (visitberlin.de).",
+    "gecontroleerd": "2026-12-29"
   },
   "Schneider Electric Marathon de Paris": {
     "editie": 2027,
@@ -200,8 +200,8 @@
     "status": "open",
     "prijs": "€169",
     "bron": "https://www.asicsmarathondeparis.com",
-    "opmerking": "Officieel 28-12: ongewijzigd; heet vanaf 2027 ASICS Marathon de Paris (50e editie, 04-04-2027). Herverdelingsplatform nog open ('La plateforme officielle de réattribution des dossards est ouverte'). Geen prijzen op site; €169 alleen volgens secundaire bronnen. Open/sluit-datums betreffen de oorspronkelijke loting. Charity (Dossards Engagés) vanaf €420 donatie; reisorganisatie-pakketten 'bientôt'.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12 (asicsmarathondeparis.com/fr): ongewijzigd; heet vanaf 2027 ASICS Marathon de Paris (50e editie, 04-04-2027). Herverdelingsplatform 'Seconde Chance' nog open. Geen prijzen op site; €169 alleen volgens secundaire bronnen. Open/sluit-datums betreffen de oorspronkelijke loting. Charity (Dossards Engagés) vanaf €420 ingezameld; reisorganisatie-pakketten 'bientôt'.",
+    "gecontroleerd": "2026-12-29"
   },
   "Edinburgh Marathon": {
     "editie": 2027,
@@ -212,8 +212,8 @@
     "status": "open",
     "prijs": null,
     "bron": "https://www.edinburghmarathon.com/marathon",
-    "opmerking": "Officiële site 28-12: ongewijzigd, 'Enter Now' (race 30-05-2027, 10:00); geen prijs/sluitdatum op marathonpagina. Secundair (o.a. OneKind-charitypagina, blog): laatste inschrijfdatum 31-01-2027, eerder sluiten bij volle capaciteit; standaard vanaf £84,50 (onbevestigd).",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officiële site 29-12: ongewijzigd, 'Enter Now' (race 30-05-2027, 10:00); geen prijs/sluitdatum. Secundair: laatste inschrijfdatum 31-01-2027 of eerder bij volle capaciteit; vanaf £84,50 (onbevestigd).",
+    "gecontroleerd": "2026-12-29"
   },
   "Dublin Marathon": {
     "editie": 2027,
@@ -224,8 +224,8 @@
     "status": "gesloten",
     "prijs": "€130",
     "bron": "https://www.irishlifedublinmarathon.ie",
-    "opmerking": "Officieel 28-12: race zo 24-10-2027; loting (open 12-11) gesloten, '2027 charity entry is now OPEN' via realbuzz. Geen wachtlijst/tweede loting vermeld (ook secundair niet gevonden). Sluitdatum 17-11 en prijs €130 uit secundaire bronnen (Irish Times/Irish Examiner, fatmarathoner).",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: race zo 24-10-2027; loting (open 12-11) gesloten, charity-inschrijving open via realbuzz. Geen wachtlijst vermeld. Sluitdatum 17-11 en prijs €130 alleen uit secundaire bronnen (Irish Times/Irish Examiner, fatmarathoner).",
+    "gecontroleerd": "2026-12-29"
   },
   "Copenhagen Marathon": {
     "editie": 2027,
@@ -236,8 +236,8 @@
     "status": "gesloten",
     "prijs": "DKK 995 + DKK 20 administratiekosten",
     "bron": "https://copenhagenmarathon.dk/en/entries-for-copenhagen-marathon-2027-will-be-allocated-through-a-lottery/",
-    "opmerking": "Officieel 28-12: ongewijzigd; racedag 09-05-2027 09:30, 'sold-out events in 2027'; alleen nog via voucher/partners/reisbureaus. Nog geen aankondiging loting 2028.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; racedag 09-05-2027 09:30, 'sold-out events in 2027'; alleen nog via voucher/partners/reisbureaus. Nog geen aankondiging loting 2028.",
+    "gecontroleerd": "2026-12-29"
   },
   "Stockholm Marathon": {
     "editie": 2027,
@@ -248,8 +248,8 @@
     "status": "uitverkocht",
     "prijs": null,
     "bron": "https://www.stockholmmarathon.se",
-    "opmerking": "Officieel 28-12: '29 Maj 2027 – slutsålt'. Geen wachtlijst/doorverkoop of info over 2028 vermeld. Volgens secundaire bron (marathons.com) wie eerst komt eerst maalt, prijs ca. SEK 1.295–1.995.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: '29 Maj 2027 – slutsålt'. Geen wachtlijst vermeld. Volgens secundaire bron (marathons.com) wie eerst komt eerst maalt, prijs ca. SEK 1.295–1.995.",
+    "gecontroleerd": "2026-12-29"
   },
   "Kyoto Marathon": {
     "editie": 2027,
@@ -260,8 +260,8 @@
     "status": "gesloten",
     "prijs": "JPY 35.000 (buitenland)",
     "bron": "https://www.kyoto-marathon.com/runner/",
-    "opmerking": "Officieel 28-12: ongewijzigd; algemene inschrijving gesloten ('一般枠のエントリー受付は終了しました'); buitenlandse plaatsen liepen tot 30-09-2026, ふるさと納税 tot 28-10-2026. Nog geen info over 2028.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; algemene inschrijving gesloten ('一般枠のエントリー受付は終了しました'); buitenlandse plaatsen liepen tot 30-09-2026, ふるさと納税 tot 28-10-2026. Racedag 21-02-2027. Nog geen info over 2028.",
+    "gecontroleerd": "2026-12-29"
   },
   "Sanlam Cape Town Marathon": {
     "editie": 2027,
@@ -272,8 +272,8 @@
     "status": "gesloten",
     "prijs": null,
     "bron": "https://capetownmarathon.com/faq/",
-    "opmerking": "Officieel 28-12: ongewijzigd; race 23-05-2027, loting 10–24-06-2026 gesloten. Nog alleen via goede doelen/internationale reisorganisaties (first come, first served sinds 26-06-2026; 'ENTRIES OPEN' bij Run for Charity). Prijs niet vermeld.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; race 23-05-2027, loting 10–24-06-2026 gesloten. Nog alleen via goede doelen/internationale reisorganisaties (first come, first served sinds 26-06-2026). Prijs niet vermeld.",
+    "gecontroleerd": "2026-12-29"
   },
   "Lifestar Malta Marathon": {
     "editie": 2027,
@@ -284,8 +284,8 @@
     "status": "open",
     "prijs": "€60 t/m 15-01-2027, daarna €70 (late inschrijving, niet gegarandeerd)",
     "bron": "https://maltamarathon.com/malta-marathon/malta-marathon-race-info/",
-    "opmerking": "Officieel 28-12: ongewijzigd; race zo 28-02-2027; €60 voor 01-12-2026 t/m 15-01-2027, officiële sluiting 15-01-2027 (of eerder als vol); daarna €70 alleen als er plaatsen over zijn. Geen vol-melding.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel 29-12: ongewijzigd; race zo 28-02-2027; €60 van 01-12-2026 t/m 15-01-2027, sluiting 15-01-2027 (of eerder als vol); daarna €70 alleen bij resterende plaatsen. Geen vol-melding. LET OP: sluit over ruim 2 weken.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "Marathon du Médoc": {
@@ -297,8 +297,8 @@
     "status": "nog niet open",
     "prijs": "€110 (startnummer); pakketten €141–€230",
     "bron": "https://www.marathondumedoc.com/en/news/registration-41st-edition/",
-    "opmerking": "Officieel 28-12: ongewijzigd; 41e editie 04-09-2027, inschrijving opent in maart 2027 (exacte datum nog niet bekend), wie eerst komt. Prijzen 2027 op https://www.marathondumedoc.com/en/2027-prices/: startnummer €110; packs €141/€167/€168/€230.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel 29-12: ongewijzigd; 41e editie 04-09-2027, inschrijving opent in maart 2027 (exacte datum onbekend), wie eerst komt. Prijzen 2027 (https://www.marathondumedoc.com/en/2027-prices/): startnummer €110; packs €141/€167/€168/€230.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "Rimi Riga Marathon": {
@@ -310,8 +310,8 @@
     "status": "open",
     "prijs": "€61 t/m 31-12-2026, daarna €71/€80/€89",
     "bron": "https://rimirigamarathon.com/en/registration/",
-    "opmerking": "Officiële registratiepagina 28-12: 'Registration is now open' voor marathon, race 16 mei (prijstabel is afbeelding, niet leesbaar). Officieel reglement 2027 (PDF): online inschrijven tot 15-05-2027 20:00; €61 t/m 31-12-2026, stijging naar €71 per 01-01-2027 (prijs niet vandaag opnieuw bevestigd; timeoutdoors.com secundair: €61–€89). LET OP: prijs stijgt over 4 dagen. Nieuw parcours in 2027.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel reglement 2027 (PDF): online inschrijven 16-06-2026 t/m 15-05-2027 20:00; €61 t/m 31-12-2026, daarna €71. Registratiepagina toonde 29-12 vooral 2026-inhoud (prijstabel is afbeelding); prijs vandaag niet opnieuw bevestigd (timeoutdoors.com secundair: €61–€89). LET OP: prijs stijgt over 3 dagen (1 januari).",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "Íslandsbanki Reykjavik Marathon": {
@@ -323,8 +323,8 @@
     "status": "open",
     "prijs": "ISK 17.000 (early bird t/m 23 april), daarna ISK 21.240; expo ISK 25.490",
     "bron": "https://www.rmi.is/en/pricelist",
-    "opmerking": "Officiële prijslijst 28-12 ongewijzigd: early bird ISK 17.000 (sept t/m 23 april), algemeen ISK 21.240 (24 april t/m 19 augustus), expo ISK 25.490; 'super offer' ISK 15.930 (periode niet vermeld); 'Register now 2027!'. Racedatum niet op prijslijst, aangehouden van eerdere controle. Geen uitverkocht-melding.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officiële prijslijst 29-12 ongewijzigd: early bird ISK 17.000 (sept t/m 23 april), algemeen ISK 21.240 (24 april t/m 19 augustus), expo ISK 25.490; 'super offer' ISK 15.930 (periode niet vermeld); 'Register now 2027!'. Racedatum niet op prijslijst, aangehouden van eerdere controle. Geen uitverkocht-melding.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "Brooks Marathon du Lac d'Annecy": {
@@ -336,8 +336,8 @@
     "status": "uitverkocht",
     "prijs": null,
     "bron": "https://www.marathondulacannecy.fr/",
-    "opmerking": "Officieel 28-12: ongewijzigd, marathon 25-04-2027 alleen nog 'Liste d'attente'; prijs niet vermeld. Openingsdatum alleen volgens secundaire bron (reference-trail.fr).",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel 29-12: ongewijzigd, marathon 25-04-2027 alleen nog 'Liste d'attente'; prijs niet vermeld. Openingsdatum alleen volgens secundaire bron (reference-trail.fr).",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "Zurich Rock 'n' Roll Running Series Madrid": {
@@ -349,8 +349,8 @@
     "status": "onbekend",
     "prijs": "€150 (excl. platformkosten en €4 federatielicentie)",
     "bron": "https://www.rockthesport.com/es/evento/zurich-rock-n-roll-running-series-madrid-2027",
-    "opmerking": "Officieel inschrijfplatform 28-12: ongewijzigd; inschrijving 14-05-2026 10:00 t/m 11-04-2027 00:00, marathon €150 incl. btw excl. platformkosten, race zo 25-04-2027 08:00. Geen uitverkocht-melding, beschikbaarheid niet expliciet. Spaanse federatielicentie (€4) verplicht.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel inschrijfplatform 29-12: ongewijzigd; inschrijving 14-05-2026 t/m 11-04-2027, marathon €150 incl. btw excl. platformkosten, race zo 25-04-2027 08:00. 'Inscríbete'-link actief, geen uitverkocht-melding, beschikbaarheid niet expliciet. Spaanse federatielicentie (€4) verplicht.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "Marathon International de Marrakech": {
@@ -362,8 +362,8 @@
     "status": "open",
     "prijs": "€80 (buitenlandse lopers)",
     "bron": "https://www.marathon-marrakech.com/en/registration",
-    "opmerking": "Officieel 28-12: ongewijzigd; 37e editie 31-01-2027, inschrijving open via SPORT UP; €80 buitenlandse lopers (halve €60); sluitdatum niet vermeld. Secundair (marathon-agenda's): sluit 30-01-2027.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel 29-12: ongewijzigd; 37e editie 31-01-2027, inschrijving open via SPORT UP; €80 voor buitenlandse niet-ingezetenen (in Marokko wonende buitenlanders €60); sluitdatum niet vermeld. Secundair (marathon-agenda's): sluit 30-01-2027.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "Swedbank Tallinn Marathon": {
@@ -375,8 +375,8 @@
     "status": "open",
     "prijs": "€65 t/m 31-12-2026, daarna €75/€85/€95",
     "bron": "https://www.jooks.ee/en/tallinn-marathon/42-2-k",
-    "opmerking": "Officieel 28-12: race 12-09-2027 09:00; €65 (11-10 t/m 31-12-2026), €75 (01-01 t/m 31-05-2027), €85 (01-06 t/m 31-08), €95 (01-09 t/m 12-09). LET OP: prijs stijgt over 4 dagen (1 januari 2027) naar €75. 20% korting 60+/onder 20, 10% groepen van 10+.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel 29-12: race 12-09-2027 09:00; €65 t/m 31-12-2026, €75 (01-01 t/m 31-05-2027), €85 (01-06 t/m 31-08), €95 (01-09 t/m 12-09). LET OP: prijs stijgt over 3 dagen (1 januari). 20% korting 60+/onder 20, 10% groepen van 10+.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "ING Night Marathon Luxembourg": {
@@ -388,8 +388,8 @@
     "status": "onbekend",
     "prijs": "vanaf €92 (incl. tijdregistratie)",
     "bron": "https://www.ing-night-marathon.lu/en/disciplines/marathon.html",
-    "opmerking": "Officieel 28-12: ongewijzigd; bib-ophaal 07–08-05-2027, start 19:00, deadline 24-03-2027 'if not sold out', vanaf €92 (incl. transponder). Open/uitverkocht niet vast te stellen op de pagina; nergens uitverkocht gemeld.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel 29-12: ongewijzigd; bib-ophaal 07–08-05-2027, start 19:00, deadline 24-03-2027 'if not sold out', vanaf €92 (incl. tijdregistratie). Inschrijfpagina linkt naar 2027-platform maar toont geen status; nergens uitverkocht gemeld. Secundair (worldsmarathons.com): 08-05-2027, max. 10.000 lopers.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "Split Marathon": {
@@ -401,8 +401,8 @@
     "status": "open",
     "prijs": "€68 t/m 31-12-2026, daarna €78 (t/m 31-01-2027), €88 (t/m 05-02-2027), €90 (raceweekend)",
     "bron": "https://live.splitmarathon.com/event/STM27/register",
-    "opmerking": "Officieel 28-12: inschrijfformulier STM27 actief, prijstabel ongewijzigd: €68 t/m 31-12-2026, per 01-01-2027 €78 (t/m 31-01), €88 (t/m 05-02), €90 (raceweekend 12-14-02-2027). Marathon 14-02-2027 09:00. Geen deelnemerslimiet vermeld. Let op: prijsstijging over 4 dagen.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel 29-12: inschrijfformulier STM27 actief, prijstabel ongewijzigd. Let op: €68 geldt nog t/m 31-12-2026; per 01-01-2027 €78 (t/m 31-01), €88 (t/m 05-02), €90 (raceweekend). Marathon 14-02-2027 09:00. Geen deelnemerslimiet vermeld.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "TUI Palma Marathon Mallorca": {
@@ -414,8 +414,8 @@
     "status": "open",
     "prijs": "€110",
     "bron": "https://www.avaibooksports.com/inscripcion/tui-palma-marathon-mallorca-2027/inscripcion_datos/?lang=en",
-    "opmerking": "Officieel inschrijfplatform (Avaibook) 28-12: ongewijzigd; marathon €110, sluit 03-10-2027 23:59 of eerder bij uitverkoop; halve marathon 'Sold Out', marathon niet. Racedatum uit eerdere controle.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel inschrijfplatform (Avaibook) 29-12: ongewijzigd; marathon €110, sluit 03-10-2027 23:59 of eerder bij uitverkoop; halve marathon uitverkocht, marathon niet. Racedatum uit eerdere controle.",
+    "gecontroleerd": "2026-12-29"
   },
   "Baxters Loch Ness Marathon": {
     "editie": 2027,
@@ -426,8 +426,8 @@
     "status": "onbekend",
     "prijs": null,
     "bron": "https://caledoniangroupevents.co.uk/loch-ness-marathon",
-    "opmerking": "Officiële site 28-12: ongewijzigd; zo 26-09-2027 met 'Enter Now'-knop, geen uitverkocht-melding; prijzen niet op officiële site (FAQ nog 2026). Secundair: Let's Do This £42,61–£74,56 (pagina vandaag 403); charity-plaatsen £40 + min. £400 sponsorgeld. 2026 was uitverkocht.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officiële site 29-12: ongewijzigd; zo 26-09-2027 met 'Enter Now'-knop, geen uitverkocht-melding, maar status niet expliciet; geen prijzen op officiële site. Secundair: Let's Do This £42,61–£74,56; charity-plaatsen £40 + min. £400 sponsorgeld. 2026 was uitverkocht.",
+    "gecontroleerd": "2026-12-29"
   },
   "Marathon du Mont-Saint-Michel": {
     "editie": 2027,
@@ -438,8 +438,8 @@
     "status": "gesloten",
     "prijs": null,
     "bron": "https://www.festivalenfrance.com/festival/marathon-du-mont-saint-michel",
-    "opmerking": "Controle 28-12 lukte niet: officiële site (marathon-montsaintmichel.com) gaf opnieuw HTTP 503; vorige waarden behouden (secundaire bronnen: marathons.com, stadion-actu, milesrepublic; reference-trail spreekt loting tegen). Racedatum 21-03-2027 (festivalenfrance.com; weekend 20–21 maart). Loting 13-10 t/m 03-11-2026; ook vandaag geen lotingsuitslag gevonden. Max. 1.000 plaatsen; prijs niet gepubliceerd.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Controle 29-12 lukte niet: officiële site gaf opnieuw HTTP 503; vorige waarden behouden. Alleen secundaire bronnen (marathons.com, stadion-actu, milesrepublic; reference-trail spreekt loting tegen). Racedatum 21-03-2027 (festivalenfrance.com). Loting 13-10 t/m 03-11-2026; geen lotingsuitslag gevonden. Max. 1.000 plaatsen; prijs niet gepubliceerd.",
+    "gecontroleerd": "2026-12-29"
   },
   "TCS Amsterdam Marathon": {
     "editie": 2027,
@@ -450,8 +450,8 @@
     "status": "open",
     "prijs": "€150",
     "bron": "https://www.tcsamsterdammarathon.nl/en",
-    "opmerking": "Officieel 28-12: ongewijzigd; marathon 'Still available', €150, max. 32.000 (30-31-10-2027). Inschrijving geopend 19-12-2026. Geen sluitdatum of wachtlijst vermeld; secundair (running.life): sluit 19-10-2027 indien niet uitverkocht.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; marathon 'Still available', €150, max. 32.000 (30-31-10-2027). Inschrijving geopend 19-12-2026. Geen sluitdatum of wachtlijst vermeld; secundair (running.life): sluit 19-10-2027 indien niet uitverkocht.",
+    "gecontroleerd": "2026-12-29"
   },
   "Big Sur International Marathon": {
     "editie": 2027,
@@ -462,8 +462,8 @@
     "status": "uitverkocht",
     "prijs": "$325",
     "bron": "https://www.bigsurmarathon.org/register/",
-    "opmerking": "Officieel 28-12: ongewijzigd; marathon 25-04-2027 uitverkocht, loting gesloten (winnaars 8 sept.); alleen nog via officiële charities, Marathon Tours & Travel of Boston 2 Big Sur. Prijs $325 niet op pagina bevestigd.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; marathon 25-04-2027 uitverkocht, loting gesloten; alleen nog via officiële charities, Marathon Tours & Travel of Boston 2 Big Sur. Prijs $325 niet op pagina bevestigd.",
+    "gecontroleerd": "2026-12-29"
   },
   "Marathon des Alpes-Maritimes Nice-Cannes": {
     "editie": 2027,
@@ -474,8 +474,8 @@
     "status": "open",
     "prijs": "vanaf €65 (eerste 1.000 inschrijvers)",
     "bron": "https://www.marathon06.com/2027/AN/epreuves/marathon/",
-    "opmerking": "Officiële site 28-12: ongewijzigd; race zo 07-11-2027, 'from €65' (eerste 1.000), 'Limited registrations' met actieve inschrijfknop, geen 'complet'-melding. Sluitdatum niet vermeld (2026 half april vol). Secundair eerder €79 genoemd.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; race zo 07-11-2027, vanaf €65 (eerste 1.000) + €1 voedselbank, 'Limited registrations' met actieve inschrijfknop, geen 'complet'. Sluitdatum niet vermeld (2026 half april vol).",
+    "gecontroleerd": "2026-12-29"
   },
   "Marathon de Bordeaux AG2R La Mondiale": {
     "editie": 2027,
@@ -486,8 +486,8 @@
     "status": "nog niet open",
     "prijs": null,
     "bron": "https://www.timeto.com/en/event/marathon-de-bordeaux-ag2r-la-mondiale",
-    "opmerking": "Timeto 28-12: ongewijzigd, alleen '2027 PRE-REGISTRATION IS NOW OPEN' (voorinschrijving voor updates); datum, prijs en opening nog niet bekend. Editie 2026 was 8 november; inschrijving 2026 opende 26 mei (secundair).",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Timeto 29-12: ongewijzigd, alleen '2027 PRE-REGISTRATION IS NOW OPEN' (voorinschrijving voor updates); datum, prijs en opening nog niet bekend. Editie 2026 was 8 november; inschrijving 2026 opende 26 mei (secundair).",
+    "gecontroleerd": "2026-12-29"
   },
   "NN Marathon Rotterdam": {
     "editie": 2027,
@@ -498,8 +498,8 @@
     "status": "uitverkocht",
     "prijs": null,
     "bron": "https://nnmarathonrotterdam.nl/en",
-    "opmerking": "Officieel 28-12: marathon 11-04-2027 'Sold out' (18.000 plekken, ca. 70.000 voorinschrijvingen). Site verwijst nu naar gratis aanmelding voor de officiële wachtlijst via het registratieplatform (geen garantie op startbewijs); geen prijs vermeld.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: marathon 11-04-2027 'Sold out' (18.000 plekken, ca. 70.000 voorinschrijvingen). Gratis aanmelding voor officiële wachtlijst via registratieplatform, zonder garantie; geen prijs vermeld.",
+    "gecontroleerd": "2026-12-29"
   },
   "Haspa Marathon Hamburg": {
     "editie": 2027,
@@ -510,8 +510,8 @@
     "status": "uitverkocht",
     "prijs": "€135",
     "bron": "https://haspa-marathon-hamburg.de/en/news",
-    "opmerking": "Officieel nieuws 28-12: ongewijzigd, 'Haspa Marathon Hamburg 2027 is officially sold out' – alle 20.000 plekken voor 25-04-2027 vergeven; halve marathon en estafette ook uitverkocht. Geen wachtlijst vermeld. Prijs €135 alleen secundair (finishers.com).",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel nieuws 29-12: ongewijzigd, 'Haspa Marathon Hamburg 2027 is officially sold out' – alle 20.000 plekken voor 25-04-2027 vergeven. Geen wachtlijst vermeld. Prijs €135 alleen secundair (finishers.com).",
+    "gecontroleerd": "2026-12-29"
   },
   "SwissCityMarathon Lucerne": {
     "editie": 2027,
@@ -522,8 +522,8 @@
     "status": "open",
     "prijs": "CHF 149 (laatste prijsstaffel)",
     "bron": "https://www.swisscitymarathon.ch/marathon/",
-    "opmerking": "Officieel 28-12: ongewijzigd; staffels CHF 109–139 uitverkocht, alleen CHF 149 'bis Limite erreicht'. Racedatum 31-10-2027 (registratieknop, laatste zondag oktober).",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; staffels CHF 109–139 uitverkocht, alleen CHF 149 'bis Limite erreicht'. Racedatum 31-10-2027.",
+    "gecontroleerd": "2026-12-29"
   },
   "DNB Oslo Maraton": {
     "editie": 2027,
@@ -534,8 +534,8 @@
     "status": "open",
     "prijs": "1.350 NOK (+50 NOK eenmalige licentie)",
     "bron": "https://oslomaraton.no/en/distanser/",
-    "opmerking": "Officieel 28-12: ongewijzigd; 18-09-2027, NOK 1.350 (incl. adm.kosten) + NOK 50 eenmalige licentie, actieve 'Sign up here!'-link, 2027 niet sold out. Open/sluitdatum niet vermeld; status afgeleid uit aanmeldlink.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel 29-12: ongewijzigd; 18-09-2027, NOK 1.350 (incl. adm.kosten) + NOK 50 eenmalige licentie, 'Sign up here!'-link, marathon niet sold out (alleen Oslotriple). Open/sluitdatum niet vermeld.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "PUMA Salzburg Marathon": {
@@ -547,8 +547,8 @@
     "status": "open",
     "prijs": null,
     "bron": "https://www.salzburg-marathon.at/",
-    "opmerking": "Officieel 28-12: ongewijzigd; 24e editie 23-05-2027, 'Melde dich jetzt an!' via datasport (geopend 25-08-2026), geen uitverkocht-melding. Prijs niet op officiële site; secundair (Finishers): €105, last minute €120.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel 29-12: ongewijzigd; 24e editie 23-05-2027, 'Melde dich jetzt an!' via datasport (geopend 25-08-2026), geen uitverkocht-melding. Prijs niet op officiële site; secundair (Finishers): €105, last minute €120.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "Valio Helsinki City Marathon": {
@@ -560,8 +560,8 @@
     "status": "open",
     "prijs": "€82 t/m 12-01-2027, daarna €89",
     "bron": "https://helsinkicityrun.fi/en/helsinkicitymarathon/",
-    "opmerking": "Officieel 28-12: race 08-05-2027; €82 t/m 12-01-2027, daarna €89 (prijsstijging over ca. 2 weken). Status 'open' afgeleid van Register-knop. Geen sluitingsdatum of uitverkocht-melding; pagina bevat nog 'TO BE UPDATED FOR 2027'-delen.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel 29-12: race 08-05-2027; €82 t/m 12-01-2027, daarna €89 (prijsstijging over 2 weken). Status 'open' afgeleid van Register-knop; geen sluitingsdatum. Pagina bevat nog 'TO BE UPDATED FOR 2027'-delen.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "PEAK Lake Garda 42": {
@@ -573,8 +573,8 @@
     "status": "uitverkocht",
     "prijs": "€73–€93 (staffels, alle uitverkocht)",
     "bron": "https://lakegarda42.com/en/",
-    "opmerking": "Officieel 28-12: ongewijzigd; marathon en halve marathon 2027 (11-04-2027) uitverkocht (alle staffels €73–€93); 'Registration for the next edition will open soon!' zonder datum voor 2028.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel 29-12: ongewijzigd; marathon en halve marathon 2027 (11-04-2027) uitverkocht (alle staffels); 'Registration for the next edition will open soon!' zonder datum voor 2028.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "Verona Run Marathon": {
@@ -586,8 +586,8 @@
     "status": "open",
     "prijs": "€64 (t/m 31 januari; Black Friday-promo €59 t/m 30 november verlopen)",
     "bron": "https://www.veronarunmarathon.it/iscrizioni-42km",
-    "opmerking": "Officieel 28-12: ongewijzigd; inschrijving open via endu.net zolang er plaatsen zijn, online sluiting 16-11-2027. €64 t/m 31 januari (Black Friday €59 t/m 30-11 verlopen); prijs daarna niet vermeld. Racedatum niet op inschrijfpagina (eerdere controle: 21-11-2027).",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel 29-12: ongewijzigd; inschrijving open via endu.net zolang er plaatsen zijn, online sluiting 16-11-2027. €64 t/m 31 januari; prijs daarna niet vermeld. Racedatum 21-11-2027 uit eerdere controle.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "Maratona do Funchal": {
@@ -599,21 +599,21 @@
     "status": "open",
     "prijs": "€90 (december)",
     "bron": "https://madeiramarathon.com/",
-    "opmerking": "Officieel 28-12: ongewijzigd; race 31-01-2027; laatste prijsstaffel €90 (01-12 t/m 31-12), geen expliciete sluitdatum of uitverkocht-melding. Secundair (worldsmarathons.com, fatmarathoner) sluiting rond 31-12/01-01. LET OP: sluit over ca. 3 dagen.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel 29-12: ongewijzigd; race 31-01-2027; laatste staffel €90 (01-12 t/m 31-12), geen expliciete sluitdatum of uitverkocht-melding. Sluiting rond 31-12 volgens secundaire bronnen (worldsmarathons.com, fatmarathoner). LET OP: sluit over ca. 2 dagen.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "Zurich Maratón Donostia San Sebastián": {
     "editie": 2027,
-    "racedatum": null,
+    "racedatum": "2027-11-28",
     "inschrijving_open": null,
     "inschrijving_sluit": null,
     "methode": "onbekend",
     "status": "nog niet open",
     "prijs": null,
     "bron": "https://www.zurichmaratonsansebastian.com/",
-    "opmerking": "Officiële site 28-12: ongewijzigd '48 ... Próximamente' zonder datum of prijzen. 2026 was 22-11; inschrijving 2025 opende 22-01 (secundair, carrerasdemontana.com) – mogelijk eind januari 2027 weer. Secundair (marathons.com): eind november 2027.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officiële homepage 29-12 (bijgewerkt 15-12) toont nu '28 noviembre 2027 – 48 Zurich Maratón'. Inschrijf- en prijspagina's nog voor 2026 (staffel €59–€95 per aantal inschrijvingen); geen openingsdatum 2027. Inschrijving 2025 opende 22-01 (secundair, carrerasdemontana.com) – mogelijk eind januari 2027 weer.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "Jerusalem Winner Marathon": {
@@ -625,8 +625,8 @@
     "status": "open",
     "prijs": "90 USD (regulier t/m 26-01-2027)",
     "bron": "https://jerusalem-marathon.com/en/tracks/marathon-en",
-    "opmerking": "Officieel 28-12: race 19-03-2027; early $76 t/m 02-12-2026, regulier $90 t/m 26-01-2027, laat $95 t/m 13-03-2027; organisatie kan eerder sluiten. Header toont 'Register', maar onder de countdown staat nog steeds 'Registration is over' – status vóór inschrijven verifiëren.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel 29-12: race 19-03-2027; regulier $90 t/m 26-01-2027, laat $95 t/m 13-03-2027; organisatie kan eerder sluiten. Pagina toont 'Register', maar ook nog steeds 'Registration is over'. Status vóór inschrijven verifiëren.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "Swedbank Vilnius Marathon": {
@@ -638,8 +638,8 @@
     "status": "open",
     "prijs": "€55 (t/m 31-03-2027)",
     "bron": "https://www.manobegimas.lt/event/75",
-    "opmerking": "Officieel registratieplatform 28-12: 12-09-2027, inschrijfknop actief, deelnemersteller nu 1.974; €55 t/m 31-03-2027 (geen prijs daarna vermeld). Geen sluitdatum of uitverkocht-melding.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel registratieplatform 29-12: ongewijzigd; 12-09-2027, inschrijfknop actief, deelnemersteller 1.981; €55 t/m 31-03-2027 (geen prijs daarna vermeld). Geen sluitdatum of uitverkocht-melding.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "TCS Sydney Marathon": {
@@ -651,8 +651,8 @@
     "status": "gesloten",
     "prijs": "AUD 330 (internationaal), AUD 280 (binnenlands)",
     "bron": "https://www.tcssydneymarathon.com/ballot-information",
-    "opmerking": "Officieel 28-12: ongewijzigd; loting 2027 gesloten (29-09 t/m 19-10-2026), uitslag 03-11-2026; nog via Charity/Travel Program. Lotingprijs AUD 330 internationaal / AUD 280 binnenlands. Geen datums loting 2028 vermeld.",
-    "gecontroleerd": "2026-12-28",
+    "opmerking": "Officieel 29-12: ongewijzigd; loting 2027 gesloten (29-09 t/m 19-10-2026), uitslag 03-11-2026; nog via Charity/Travel Program. Geen info over loting 2028.",
+    "gecontroleerd": "2026-12-29",
     "bron_lijst": "ontdekt"
   },
   "Midnight Sun Marathon": {
@@ -664,8 +664,8 @@
     "status": "open",
     "prijs": "NOK 1.200 (vanaf 01-09-2026); NOK 1.300 vanaf 01-04-2027; NOK 1.400 vanaf 01-06-2027",
     "bron": "https://msm.no/en/midnight-sun-marathon/pamelding-msm/",
-    "opmerking": "Officiële inschrijfpagina 28-12: ongewijzigd; prijstrappen NOK 1.050 (01-07-2026), 1.200 (01-09-2026), 1.300 (01-04-2027), 1.400 (01-06-2027). Status 'open' afgeleid van inschrijflink; sluit- en racedatum niet op deze pagina (racedatum uit eerdere controle).",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officiële inschrijfpagina 29-12: ongewijzigd; prijstrappen NOK 1.050 (01-07-2026), 1.200 (01-09-2026), 1.300 (01-04-2027), 1.400 (01-06-2027). Status afgeleid van inschrijflink; sluit- en racedatum niet op deze pagina (racedatum uit eerdere controle).",
+    "gecontroleerd": "2026-12-29"
   },
   "Jungfrau-Marathon": {
     "editie": 2027,
@@ -676,8 +676,8 @@
     "status": "nog niet open",
     "prijs": null,
     "bron": "https://www.jungfrau-marathon.ch",
-    "opmerking": "Officieel 28-12: ongewijzigd; event 10./11-09-2027, inschrijving opent 14-02-2027 08:00 (lokale tijd); 4000 startplaatsen first come, first served. Prijs niet vermeld.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; 34e editie 10./11-09-2027 (marathon 11-09), inschrijving opent 14-02-2027 08:00 (lokale tijd); 4000 startplaatsen, first come, first served. Prijs niet vermeld.",
+    "gecontroleerd": "2026-12-29"
   },
   "Termal Bologna Marathon": {
     "editie": 2027,
@@ -688,8 +688,8 @@
     "status": "open",
     "prijs": null,
     "bron": "https://www.bolognamarathon.run/?lang=en",
-    "opmerking": "Officieel 28-12: ongewijzigd, marathon 07-03-2027 'Registrations open'. Sluitdatum 21-02-2027 (of eerder bij 3.600 deelnemers), opening en tarief €65 tot 20-10-2026 alleen secundair; huidig tarief onbekend. Italiaans sportmedisch certificaat vereist.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Controle 29-12 lukte niet: officiële site gaf alleen botverificatie ('Please wait while your request is being verified'); vorige waarden behouden. Sluitdatum 21-02-2027 of eerder bij 3.600 deelnemers (secundair); huidig marathontarief onbekend. Italiaans sportmedisch certificaat vereist.",
+    "gecontroleerd": "2026-12-29"
   },
   "Zürich Marathon": {
     "editie": 2027,
@@ -700,8 +700,8 @@
     "status": "uitverkocht",
     "prijs": null,
     "bron": "https://www.zuerichmarathon.ch",
-    "opmerking": "Officieel 28-12: ongewijzigd; marathon en halve marathon 2027 (11-04-2027) 'SOLD OUT'; alleen 10K open. Methode aangenomen als vrije inschrijving. Geen wachtlijst vermeld, geen prijzen op homepage.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; marathon 2027 (11-04-2027) 'SOLD OUT'. Methode aangenomen als vrije inschrijving. Geen wachtlijst vermeld, geen prijzen op homepage.",
+    "gecontroleerd": "2026-12-29"
   },
   "Altra Yorkshire Marathon": {
     "editie": 2027,
@@ -712,20 +712,20 @@
     "status": "open",
     "prijs": "£66-£120 (secundaire bron)",
     "bron": "https://www.runforall.com/events/marathon/yorkshire-marathon",
-    "opmerking": "Officiële pagina 28-12: ongewijzigd, zondag 17-10-2027 en 'ENTER EVENT'-knop (status 'open' daaruit afgeleid); geen prijs/sluitdatum op pagina. Prijsrange alleen secundair (timeoutdoors.com).",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officiële pagina 29-12: ongewijzigd, zondag 17-10-2027, 'ENTER EVENT'-knop (status 'open' daaruit afgeleid); geen prijs/sluitdatum. Prijsrange alleen secundair (timeoutdoors.com).",
+    "gecontroleerd": "2026-12-29"
   },
   "TREK Antwerp Marathon": {
     "editie": 2027,
     "racedatum": "2027-10-24",
     "inschrijving_open": null,
-    "inschrijving_sluit": null,
+    "inschrijving_sluit": "2027-10-23",
     "methode": "vrije inschrijving",
     "status": "open",
-    "prijs": "circa €96,30 voordeeltarief (secundaire bron)",
-    "bron": "https://antwerpmarathon.com/nl",
-    "opmerking": "Officieel 28-12: ongewijzigd; 'De inschrijvingen zijn nu geopend' (voordeeltarief, geen bedrag), race 24-10-2027. Bedrag alleen secundair (letsdothis.com). Geen sluitdatum/uitverkocht-melding.",
-    "gecontroleerd": "2026-12-28"
+    "prijs": "€115 voordeeltarief + 7% servicekosten",
+    "bron": "https://antwerpmarathon.com/nl/editie-2027/",
+    "opmerking": "Officieel 29-12 (editie-2027-pagina): marathon €115 voordeeltarief (incl. shirt) + 7% servicekosten, geldt 'zolang de tickets beschikbaar zijn', geen einddatum of 1-januari-stijging vermeld; prijzen kunnen wijzigen. Online inschrijven t/m 23-10-2027 23:59 (groepen t/m 27-09). Race 24-10-2027. Geen uitverkocht-melding.",
+    "gecontroleerd": "2026-12-29"
   },
   "TUI Rhodes Marathon": {
     "editie": 2027,
@@ -736,8 +736,8 @@
     "status": "onbekend",
     "prijs": "€45 t/m 31-01-2027; €55 vanaf 01-02-2027 (groep 10+: €40/€50)",
     "bron": "https://www.myrace.gr/event/5969/registrations.html",
-    "opmerking": "Officieel 28-12 (myrace.gr): marathon nog 'μη διαθέσιμα', status daarom onbekend. €45 t/m 31-01-2027, €55 vanaf 01-02-2027 (groep 10+ €40/€50, korting €35); sluiting 07-04-2027 of eerder bij 500 lopers; race 18-04-2027 07:30. Ongewijzigd.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12 (myrace.gr): marathoninschrijving nog 'μη διαθέσιμα', status daarom onbekend. €45 t/m 31-01-2027, €55 vanaf 01-02-2027 (groep 10+ €40/€50, korting €35); sluiting 07-04-2027 of eerder bij 500 lopers; race 18-04-2027 07:30. Ongewijzigd.",
+    "gecontroleerd": "2026-12-29"
   },
   "XM Limassol Marathon": {
     "editie": 2027,
@@ -748,8 +748,8 @@
     "status": "open",
     "prijs": "€20-€70 alle afstanden (secundaire bron)",
     "bron": "https://raceroster.com/events/2027/110607/xm-limassol-marathon-2027",
-    "opmerking": "Race Roster (officieel inschrijfplatform) 28-12: evenement 3-4 april 2027, Register-knop actief, geen prijzen/sluitdatum. Marathon op zo 04-04 alleen volgens secundaire bronnen. Sluitdatum (worldsmarathons.com) en prijsrange (visitcyprus.com) secundair; status 'open' afgeleid.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Race Roster (officieel inschrijfplatform) 29-12: evenement 3-4 april 2027, Register-knoppen actief, geen prijzen of sluitdatum. Marathon op zo 04-04, sluitdatum (worldsmarathons.com) en prijsrange (visitcyprus.com) alleen secundair; status 'open' afgeleid.",
+    "gecontroleerd": "2026-12-29"
   },
   "Bergen City Marathon": {
     "editie": 2027,
@@ -760,8 +760,8 @@
     "status": "open",
     "prijs": null,
     "bron": "https://bergencitymarathon.no/",
-    "opmerking": "Officiële site 28-12: ongewijzigd; zaterdag 24-04-2027 en knop 'Meld deg på nå' (status 'open' daaruit afgeleid). Prijs niet vermeld; secundair (studentbergen.com) NOK 200-2800 afhankelijk van afstand/moment, niet geverifieerd.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officiële site 29-12: ongewijzigd; zaterdag 24-04-2027 en knop 'Meld deg på nå' (status 'open' daaruit afgeleid). Prijs niet op officiële site; secundair (studentbergen.com) NOK 200-2800 afhankelijk van afstand/moment, niet geverifieerd.",
+    "gecontroleerd": "2026-12-29"
   },
   "Energa Gdańsk Maraton": {
     "editie": 2027,
@@ -772,8 +772,8 @@
     "status": "open",
     "prijs": "229 PLN t/m 31-12-2026, daarna 259 PLN (t/m 31-01-2027), 289 PLN (t/m 28-02), 319 PLN (t/m 15-04), 359 PLN ter plaatse",
     "bron": "https://gdanskmaraton.com/en/marathon-entry-fees/",
-    "opmerking": "Officieel 28-12: race 25-04-2027 09:00, inschrijving open. Tarieven nu gevonden op officiële pagina marathon-entry-fees: 229 PLN t/m 31-12-2026, daarna 259 PLN (t/m 31-01-2027), 289 PLN (t/m 28-02), 319 PLN (t/m 15-04-2027), 359 PLN op wedstrijdbureau. Geen expliciete sluitdatum (laatste online staffel t/m 15-04-2027). Openingsdatum van amberexpo.pl (secundair).",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; race 25-04-2027, inschrijving loopt. Let op: 229 PLN geldt nog t/m 31-12-2026, per 01-01-2027 259 PLN. Geen expliciete sluitdatum (laatste online staffel t/m 15-04-2027). Openingsdatum van amberexpo.pl (secundair).",
+    "gecontroleerd": "2026-12-29"
   },
   "Run In Lyon Marathon": {
     "editie": 2027,
@@ -784,8 +784,8 @@
     "status": "open",
     "prijs": null,
     "bron": "https://www.runinlyon.com/en/races/run-in-lyon-engaged",
-    "opmerking": "Officieel 28-12: ongewijzigd, 'REGISTRATION FOR 2027 IS OPEN', race 03-10-2027. Prijs en sluitdatum niet vermeld. Ook charity-startbewijzen.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd, 'REGISTRATION FOR 2027 IS OPEN', race 03-10-2027. Prijs en sluitdatum niet vermeld. Ook charity-startbewijzen.",
+    "gecontroleerd": "2026-12-29"
   },
   "Maratona di Ravenna Città d'Arte": {
     "editie": 2027,
@@ -796,8 +796,8 @@
     "status": "open",
     "prijs": "€58 (early bird)",
     "bron": "https://maratonadiravenna.com/",
-    "opmerking": "Officiële site 28-12: ongewijzigd; 14-11-2027 09:15, 'Maratona di Ravenna a € 58,00' en 'Iscriviti ora con le quote Early bird!' via AvaiBookSports; einddatum early bird niet vermeld. Let op: site toont ook banner 'La gara è ultimata, a breve verranno annunciate nuove date!' (tegenstrijdig). Secundair (finishers.com, 2026): staffel €53/€64/€75/€90. Italiaans sportmedisch certificaat vereist.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officiële site 29-12: ongewijzigd; 14-11-2027 09:15, marathon €58 early bird via AvaiBookSports, einddatum early bird niet vermeld. Site toont nog tegenstrijdige banner 'La gara è ultimata, a breve verranno annunciate nuove date!'. Secundair (finishers.com, 2026): staffel €53/€64/€75/€90. Italiaans sportmedisch certificaat vereist.",
+    "gecontroleerd": "2026-12-29"
   },
   "WACHAUmarathon": {
     "editie": 2027,
@@ -808,8 +808,8 @@
     "status": "open",
     "prijs": "€110 (eerste 1.000 inschrijvingen), daarna €120/€130/€140; + €9,90 administratiekosten",
     "bron": "https://time2win.at/event/1261",
-    "opmerking": "Officieel 28-12 (time2win): 'Anmeldung starten' actief voor 27e editie, start 26-09-2027 10:00 Emmersdorf. Marathon €110 voor eerste 1.000 (nog 675 over; 24-12: 818), daarna €120 (na 1.000), €130 (na 4.500), €140 (na 8.000), + €9,90 verwerkingskosten. Anmeldeschluss 31-08-2027 23:59. Openingsdatum onbekend.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12 (time2win): inschrijving actief, start 26-09-2027 10:00 Emmersdorf. €110 voor eerste 1.000 (nog 628 over; 28-12: 675), daarna €120/€130/€140, + €9,90 verwerkingskosten. Anmeldeschluss 31-08-2027 23:59. Openingsdatum onbekend.",
+    "gecontroleerd": "2026-12-29"
   },
   "Marathon de La Rochelle Serge Vigot": {
     "editie": 2027,
@@ -820,8 +820,8 @@
     "status": "nog niet open",
     "prijs": "€58 (tarief 2026, al 4 edities ongewijzigd)",
     "bron": "https://marathondelarochelle.com/",
-    "opmerking": "Officieel 28-12: ongewijzigd; site toont nog editie 2026, wel aankondiging 36e editie zonder datum; geen inschrijfdatum 2027. €58 is tarief 2026 ('inchangé depuis 4 éditions'). Secundair: eind november 2027 verwacht; in 2026 opende inschrijving 5 maart.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; site toont nog editie 2026 (35e), wel vermelding 36e editie zonder datum; geen inschrijfdatum 2027. €58 is tarief 2026 ('inchangé depuis 4 éditions'). Secundair: eind november 2027 verwacht; in 2026 opende inschrijving 5 maart.",
+    "gecontroleerd": "2026-12-29"
   },
   "JAL Honolulu Marathon": {
     "editie": 2027,
@@ -832,8 +832,8 @@
     "status": "open",
     "prijs": null,
     "bron": "https://www.honolulumarathon.org/key-information/faqs",
-    "opmerking": "Officiële FAQ/How to Enter 28-12: ongewijzigd; online inschrijving 2027 open sinds 14-12-2026 ('2027 Early Entry Open'); marathon zondag 12-12-2027. Tarieven niet op officiële pagina's (alleen 'priority entry rates'); geen online sluitdatum, late inschrijving op Expo.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; '2027 Entries Open' sinds 14-12-2026, 'priority entry rates online this week'; marathon 12-12-2027. Tarieven niet op officiële pagina's; geen online sluitdatum, late inschrijving op Expo.",
+    "gecontroleerd": "2026-12-29"
   },
   "Wizz Air Milano Marathon": {
     "editie": 2027,
@@ -844,8 +844,8 @@
     "status": "open",
     "prijs": "onbekend (servicekosten €5; annuleringsverzekering €10)",
     "bron": "https://www.milanomarathon.it/?p=11745",
-    "opmerking": "De knop 'Iscriviti ora' leidt naar Njuko. De organisatie kan eerder sluiten. Het basistarief voor 2027 staat niet op de site; volgens mentelocale.it was het in 2026 €116 en raakte die editie uitverkocht.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; inschrijving via Njuko t/m 31-03-2027 23:59 (kan eerder sluiten), race 04-04-2027. Basistarief 2027 niet op de site (variabel, vroeg = goedkoper); volgens mentelocale.it was het in 2026 €116 en raakte die editie uitverkocht.",
+    "gecontroleerd": "2026-12-29"
   },
   "Zagrebački Powerade maraton": {
     "editie": 2027,
@@ -856,20 +856,20 @@
     "status": "open",
     "prijs": "€45 (gravure +€7, annuleringsverzekering +€10)",
     "bron": "https://registration.zagreb-marathon.com/",
-    "opmerking": "Inschrijving open, 449 van 1.100 plekken bezet. Geen sluitingsdatum vermeld.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; 35e editie 10-10-2027, inschrijving open, 449 van 1.100 plekken bezet. Geen sluitingsdatum vermeld.",
+    "gecontroleerd": "2026-12-29"
   },
   "Powerade Beogradski maraton": {
     "editie": 2027,
     "racedatum": "2027-04-18",
-    "inschrijving_open": null,
+    "inschrijving_open": "2026-06-01",
     "inschrijving_sluit": null,
-    "methode": "onbekend",
-    "status": "nog niet open",
-    "prijs": null,
-    "bron": "https://www.bgdmarathon.org/",
-    "opmerking": "De homepage noemt het weekend van 17-18 april 2027, maar heeft nog geen inschrijfknop voor de marathon. De status is daarom afgeleid.",
-    "gecontroleerd": "2026-12-28"
+    "methode": "vrije inschrijving",
+    "status": "open",
+    "prijs": "€80 (Late Registration t/m 28-02-2027), daarna €90 (01-03 t/m 31-03-2027), €100 op de expo vanaf 14-04-2027",
+    "bron": "https://europeanrunningchampionships.com/",
+    "opmerking": "Officieel 29-12: volgens bgdmarathon.org (04-06-2026) is de inschrijving open via de site van het EK hardlopen (erch2027.com, nu europeanrunningchampionships.com), met een actieve 'Register Now'-knop. Massamarathon zo 18-04-2027 08:00. Huidig tarief €80 t/m 28-02-2027. Openingsdatum afgeleid uit de Early Bird-periode (vanaf 01-06-2026). Geen expliciete sluitdatum.",
+    "gecontroleerd": "2026-12-29"
   },
   "Wizz Air Sofia Marathon": {
     "editie": 2027,
@@ -880,8 +880,8 @@
     "status": "onbekend",
     "prijs": null,
     "bron": "https://www.sofiamarathon.bg/",
-    "opmerking": "Voor 2027 geldt een quotum van 15.000 deelnemers (alle afstanden). De inschrijfpagina toont 1.834 vrije plekken voor de 42 km, maar zonder jaartal. Volgens BTA kostte het early-birdtarief in 2026 €20.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; 2027 op 9-10 oktober (marathon 10-10 09:00), quotum 15.000 deelnemers (nieuws 01-12-2026). Inschrijfstatus en prijs 2027 niet vast te stellen. Secundair (BTA): early bird 2026 was €20.",
+    "gecontroleerd": "2026-12-29"
   },
   "BMO Vancouver Marathon": {
     "editie": 2027,
@@ -892,8 +892,8 @@
     "status": "loting loopt",
     "prijs": "onbekend (CAD)",
     "bron": "https://bmovanmarathon.ca/register",
-    "opmerking": "De marathon is vol. Er loopt een loting voor 200 extra plekken die sluit op 10 januari 2027; winnaars horen het uiterlijk 12 januari.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; marathon vol, loting voor 200 extra plekken sluit 10-01-2027 (23:59 PT), winnaars uiterlijk 12-01. Prijs niet vermeld.",
+    "gecontroleerd": "2026-12-29"
   },
   "Dingle Marathon": {
     "editie": 2027,
@@ -904,8 +904,8 @@
     "status": "uitverkocht",
     "prijs": "€84 + 7% boekingskosten",
     "bron": "https://www.dinglemarathon.ie/register",
-    "opmerking": "De site verwijst alleen nog naar een wachtlijst via Eventmaster. 'Uitverkocht' is daaruit afgeleid; de site zegt het niet letterlijk.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; site verwijst alleen naar wachtlijst (Eventmaster). 'Uitverkocht' afgeleid, niet letterlijk vermeld.",
+    "gecontroleerd": "2026-12-29"
   },
   "Marathon du Vignoble d'Alsace": {
     "editie": 2027,
@@ -916,8 +916,8 @@
     "status": "uitverkocht",
     "prijs": null,
     "bron": "https://www.marathon-alsace.com/",
-    "opmerking": "Er is een wachtlijst sinds 26 oktober en een officiële startnummerbeurs sinds half november. Inschrijvingen van 2026 schuiven automatisch door naar 2027. 'Uitverkocht' is afgeleid.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; 20e editie 30-05-2027. Wachtlijst sinds 26 oktober, officiële startnummerbeurs sinds half november; inschrijvingen 2026 schuiven automatisch door naar 2027. 'Uitverkocht' is afgeleid (niet expliciet vermeld).",
+    "gecontroleerd": "2026-12-29"
   },
   "Lago Maggiore Marathon": {
     "editie": 2027,
@@ -928,8 +928,8 @@
     "status": "onbekend",
     "prijs": null,
     "bron": "https://www.lagomaggioremarathon.it/",
-    "opmerking": "De knop 'Iscriviti' via endu.net is actief en het maximum is 1.500 deelnemers. De site zegt niet expliciet dat de inschrijving open is.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officiële site 29-12: race 07-11-2027, knop 'Iscriviti' (endu.net) actief, max. 1.500 deelnemers. Geen prijs, sluitdatum of expliciete melding dat inschrijving open is.",
+    "gecontroleerd": "2026-12-29"
   },
   "Brighton Marathon": {
     "editie": 2027,
@@ -940,8 +940,8 @@
     "status": "uitverkocht",
     "prijs": null,
     "bron": "https://www.londonmarathonevents.co.uk/brighton-marathon-weekend",
-    "opmerking": "De reguliere inschrijving is uitverkocht; alleen charityplaatsen zijn nog beschikbaar. Het oude domein brightonmarathonweekend.co.uk verwijst door naar deze site.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; 'General Entry is sold out', alleen charityplaatsen nog beschikbaar; weekend 3-4 april 2027. Geen prijs vermeld.",
+    "gecontroleerd": "2026-12-29"
   },
   "Košice Peace Marathon": {
     "editie": 2027,
@@ -952,8 +952,8 @@
     "status": "onbekend",
     "prijs": "€55 tot 31-3-2027, €60 tot 30-6, €65 tot 31-8, daarna €70",
     "bron": "https://www.kosicemarathon.com/propozicie-mmm/",
-    "opmerking": "Online inschrijven via registration.kosicemarathon.com. De openingsdatum staat er niet bij. Tijdslimiet 6 uur, start om 9:00.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; race 03-10-2027, tarieven gepubliceerd, maar inschrijfsysteem toont nog geen editie 2027. Secundair (AIMS): inschrijving opende eerdere jaren begin januari.",
+    "gecontroleerd": "2026-12-29"
   },
   "Maratón Internacional de Buenos Aires": {
     "editie": 2027,
@@ -964,8 +964,8 @@
     "status": "onbekend",
     "prijs": "US$120 (buitenlanders)",
     "bron": "https://maratondebuenosaires.com/",
-    "opmerking": "Inschrijven via een profiel op ticketear.com.ar. Open- en sluitdatum en status staan niet op de site.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; volgende editie 19-09-2027, inschrijven via ticketear.com.ar. Open/sluitdatum en status niet vermeld. Secundair (Braziliaanse media): verkoop voor Brazilianen via Ticket Sports.",
+    "gecontroleerd": "2026-12-29"
   },
   "Lausanne Marathon": {
     "editie": 2027,
@@ -976,8 +976,8 @@
     "status": "open",
     "prijs": "CHF 89 tot 28 feb, CHF 91 van 1 mrt tot 31 mei, CHF 93 vanaf 1 jun",
     "bron": "https://lausanne-marathon.com/en/registration/",
-    "opmerking": "Inschrijven via datasport; de homepage toont 3.611 resterende plekken. De inschrijving sluit zodra het maximum bereikt is.",
-    "gecontroleerd": "2026-12-28"
+    "opmerking": "Officieel 29-12: ongewijzigd; 24-10-2027, inschrijving via datasport open, 3.611 plekken resterend; sluit zodra maximum bereikt is. Volgende prijsstap 01-03 (CHF 91).",
+    "gecontroleerd": "2026-12-29"
   },
-  "laatste_run": "2026-12-28"
+  "laatste_run": "2026-12-29"
 }
